@@ -22,3 +22,4 @@ cloudflare-env.d.ts
 
 # generated / local
 tsconfig.tsbuildinfo
+src/content/schedule.json
