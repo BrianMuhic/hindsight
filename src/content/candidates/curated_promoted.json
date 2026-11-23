@@ -1,0 +1,3189 @@
+[
+  {
+    "id": "apple-iphone",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Apple Reinvents the Phone with iPhone",
+    "publication": "Apple",
+    "date": "2007-01-09",
+    "sourceUrl": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A widescreen iPod with touch controls, a mobile phone, and an internet communicator — Apple says it is all three.",
+    "context": "Steve Jobs demoed the device at Macworld. Hidden backup units sat under the podium because no single prototype could survive the whole presentation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "apple-ipod",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Apple Introduces iPod",
+    "publication": "Apple",
+    "date": "2001-10-23",
+    "sourceUrl": "https://www.apple.com/newsroom/2001/10/23Apple-Introduces-iPod/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A pocket music player that holds a thousand songs and connects to Macintosh computers through a high-speed port.",
+    "context": "The slogan was '1,000 songs in your pocket.' Windows support came later; the first model was Mac-only.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "apple-ipad",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Apple Launches iPad",
+    "publication": "Apple",
+    "date": "2010-01-27",
+    "sourceUrl": "https://www.apple.com/newsroom/2010/01/27Apple-Launches-iPad/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A thin slate between a phone and a laptop, aimed at browsing, mail, photos, video and books.",
+    "context": "Critics called it a large iPod touch. Within months it defined a new product category.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "apple-macintosh",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Apple Introduces a Computer for the Rest of Us: The Macintosh",
+    "publication": "Apple",
+    "date": "1984-01-24",
+    "sourceUrl": "https://www.mac-history.net/apple-history-information/apple-press-info/1984/01/24/apple-introduces-a-computer-for-the-rest-of-us-the-macintosh",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A personal computer with a graphical interface and a mouse, priced for individuals rather than corporations.",
+    "context": "The launch followed the '1984' Super Bowl ad. Jobs unveiled the machine by letting it speak for itself.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ibm-pc",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "IBM Personal Computer",
+    "publication": "IBM",
+    "date": "1981-08-12",
+    "sourceUrl": "https://www.ibm.com/history/personal-computer",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Big Blue enters the desktop market with an open architecture and third-party software.",
+    "context": "The PC used off-the-shelf parts and Microsoft's DOS, a choice that defined the clone industry.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "microsoft-windows-95",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Microsoft Windows 95 is here!",
+    "publication": "Microsoft",
+    "date": "1995-08-24",
+    "sourceUrl": "https://news.microsoft.com/1995/08/24/microsoft-windows-95-is-here/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A new consumer operating system with a Start button, taskbar, and long file names.",
+    "context": "The launch featured the Rolling Stones and midnight store openings. It sold millions of copies in the first week.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "netscape-ipo",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Netscape's IPO: Anatomy of a Boom",
+    "publication": "Wired",
+    "date": "1995-08-09",
+    "sourceUrl": "https://www.wired.com/1995/08/netscape/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A browser company with little revenue goes public and sets Wall Street on fire.",
+    "context": "Shares opened far above the offer price. The day became a symbol of the commercial web boom.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "google-ipo",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Google Inc. Prices Initial Public Offering of Class A Common Stock",
+    "publication": "Google",
+    "date": "2004-08-18",
+    "sourceUrl": "https://googlepress.blogspot.com/2004/08/google-inc-prices-initial-public.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The search company sells shares through a modified Dutch auction rather than a traditional roadshow.",
+    "context": "The unconventional IPO was meant to open access beyond Wall Street insiders. The stock still jumped on day one.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "amazon-ipo",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Amazon.com, Inc. Announces Initial Public Offering",
+    "publication": "Amazon",
+    "date": "1997-05-15",
+    "sourceUrl": "https://press.aboutamazon.com/1997/5/amazon-com-inc-announces-initial-public-offering",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An online bookstore takes its stock public after a few years of selling books over the web.",
+    "context": "Jeff Bezos warned investors that it would be a long-term bet. The company was still years from consistent profit.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "facebook-ipo",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Facebook, Inc. Announces Pricing of Initial Public Offering",
+    "publication": "Facebook",
+    "date": "2012-05-17",
+    "sourceUrl": "https://investor.fb.com/investor-news/press-release-details/2012/Facebook-Inc-Announces-Pricing-of-Initial-Public-Offering/default.aspx",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The social network prices its shares ahead of one of the largest tech offerings in history.",
+    "context": "Trading glitches and a soft first day made the debut infamous even as the company later soared.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "youtube-sold",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Google To Acquire YouTube for $1.65 Billion in Stock",
+    "publication": "Google",
+    "date": "2006-10-09",
+    "sourceUrl": "https://googlepress.blogspot.com/2006/10/google-to-acquire-youtube-for-165_09.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A video-sharing site barely a year and a half old is bought by the search giant.",
+    "context": "Copyright fights were already raging. Google bet that the audience mattered more than the lawsuits.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "instagram-sold",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Facebook to Acquire Instagram",
+    "publication": "Facebook",
+    "date": "2012-04-09",
+    "sourceUrl": "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A photo-sharing app with tens of millions of users joins the social network.",
+    "context": "The deal closed for about a billion dollars in cash and stock. Instagram still had only a handful of employees.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "whatsapp-sold",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Facebook to Acquire WhatsApp",
+    "publication": "Facebook",
+    "date": "2014-02-19",
+    "sourceUrl": "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A messaging service used by hundreds of millions is bought in one of tech's largest deals.",
+    "context": "The price approached nineteen billion dollars. Founders insisted the product would stay ad-free for a while.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "twitter-launch-blog",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "twitter, a new service",
+    "publication": "Obvious Corp",
+    "date": "2006-07-15",
+    "sourceUrl": "https://blog.twitter.com/en_us/a/2006/introducing-twitter",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A small messaging service lets people answer one question in short updates: what are you doing?",
+    "context": "The public launch followed an internal tool used at Odeo. The character limit came from SMS constraints.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "spotify-launch-us",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Hello America. Spotify here.",
+    "publication": "Spotify",
+    "date": "2011-07-14",
+    "sourceUrl": "https://newsroom.spotify.com/2011-07-14/hello-america-spotify-here/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A European music streaming service opens to listeners in the United States by invitation.",
+    "context": "The US launch came after years of label negotiations. Invite codes circulated like currency.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "netflix-dvd",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Netflix.com Launches the First Easy-to-Use Online DVD Rental Store",
+    "publication": "Netflix",
+    "date": "1998-04-14",
+    "sourceUrl": "https://about.netflix.com/news/netflixcom-launches-the-first-easy-to-use-online-dvd-rental-store",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An online store rents DVDs by mail with no late fees promised in the pitch.",
+    "context": "Streaming was years away. Early customers mailed discs back in red envelopes.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tesla-ipo",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Tesla Motors Announces Pricing of Initial Public Offering",
+    "publication": "Tesla",
+    "date": "2010-06-28",
+    "sourceUrl": "https://ir.tesla.com/press-release/tesla-motors-announces-pricing-initial-public-offering",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An electric-car startup prices its shares as the first American car IPO in many years.",
+    "context": "The Roadster was already on the road; the Model S was still ahead. Cash burn worried many analysts.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "space-x-falcon1",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Falcon 1 Flight 4 Successfully Achieves Earth Orbit",
+    "publication": "SpaceX",
+    "date": "2008-09-28",
+    "sourceUrl": "https://www.spacex.com/updates",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "notes": "Confirm exact press title against SpaceX archives before launch; wording commonly cited in SpaceX history summaries.",
+    "snippet": "A privately built rocket reaches orbit after three previous failures.",
+    "context": "Elon Musk has said the company was nearly out of money. Success opened NASA cargo contracts.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "watson-jeopardy",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Watson Wins First Place on Jeopardy!",
+    "publication": "IBM",
+    "date": "2011-02-16",
+    "sourceUrl": "https://www.ibm.com/history/watson-jeopardy",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An IBM question-answering system beats human champions on a televised quiz show.",
+    "context": "The match aired over three nights. Watson had access to encyclopedias but not the open internet during play.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "alphago",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "AlphaGo beats Lee Doduk",
+    "publication": "DeepMind",
+    "date": "2016-03-15",
+    "sourceUrl": "https://deepmind.google/research/alphago/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "notes": "Use DeepMind's published match reporting; adjust text to exact on-page headline if different when promoting.",
+    "snippet": "A machine-learning system defeats a top Go champion in a multi-game match in Seoul.",
+    "context": "Move 37 in game two stunned commentators. Lee Sedol later won one game of the five.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "openai-gpt3",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Language Models are Few-Shot Learners",
+    "publication": "OpenAI",
+    "date": "2020-05-28",
+    "sourceUrl": "https://arxiv.org/abs/2005.14165",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Researchers describe a large language model that performs new tasks from a few examples in the prompt.",
+    "context": "The paper introduced GPT-3. API access followed; ChatGPT came more than two years later.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "intel-4004",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Announcing a new era of integrated electronics",
+    "publication": "Intel",
+    "date": "1971-11-15",
+    "sourceUrl": "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A magazine advertisement introduces a four-bit microprocessor on a single chip.",
+    "context": "The 4004 was designed for a Japanese calculator. It became the first commercially available microprocessor.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "xerox-alto",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Alto: A personal computer",
+    "publication": "Xerox PARC",
+    "date": "1973-03-01",
+    "sourceUrl": "https://www.computerhistory.org/revolution/input-output/14/347",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A research lab machine combines a bitmapped display, mouse, and overlapping windows.",
+    "context": "The Alto was never a mass-market product. Visitors from Apple later cited it as inspiration.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mozilla-firefox-1",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Firefox 1.0 launching worldwide",
+    "publication": "Mozilla",
+    "date": "2004-11-09",
+    "sourceUrl": "https://blog.mozilla.org/press/2004/11/firefox-1-0-launching-worldwide/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An open-source browser leaves preview status and invites the world to download.",
+    "context": "A two-page New York Times ad listed thousands of donors. Internet Explorer's share began to slip.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "android-launch",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Google Announces Android Partner Program",
+    "publication": "Google",
+    "date": "2007-11-05",
+    "sourceUrl": "https://googlepress.blogspot.com/2007/11/google-announces-android-partner_05.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An open mobile platform backed by a handset alliance aims to do for phones what the web did for PCs.",
+    "context": "The first consumer Android phone arrived a year later. Apple's iPhone had launched months earlier.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "kindle-launch",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Introducing Amazon Kindle",
+    "publication": "Amazon",
+    "date": "2007-11-19",
+    "sourceUrl": "https://press.aboutamazon.com/news-releases/news-release-details/introducing-amazon-kindle",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A wireless reading device stores hundreds of books and downloads new ones over a cellular network.",
+    "context": "The first run sold out in hours. E-ink made the screen readable in sunlight.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "dropbox-ycombinator",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "post",
+    "proposedText": "Sync your files online and across computers",
+    "publication": "Dropbox / Y Combinator",
+    "date": "2007-06-01",
+    "sourceUrl": "https://www.ycombinator.com/companies/dropbox",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A demo video shows folders that update themselves between machines without emailing attachments.",
+    "context": "The video went viral on Digg and Hacker News and filled the beta waiting list overnight.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "wiki-leak-collateral",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Collateral Murder",
+    "publication": "WikiLeaks",
+    "date": "2010-04-05",
+    "sourceUrl": "https://wikileaks.org/wiki/Collateral_Murder,_5_Apr_2010",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A leaked cockpit video from an Apache helicopter over Baghdad is posted for the world to watch.",
+    "context": "The release ignited debate over rules of engagement and classified disclosures.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "snowden-prism",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "NSA collecting phone records of millions of Verizon customers daily",
+    "publication": "The Guardian",
+    "date": "2013-06-05",
+    "sourceUrl": "https://www.theguardian.com/world/2013/jun/06/nsa-phone-records-verizon-court-order",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A secret court order forces a major carrier to hand over call metadata on an ongoing basis.",
+    "context": "Edward Snowden was named as the source within days. More programs followed in the reporting.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "cambridge-analytica",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach",
+    "publication": "The Guardian",
+    "date": "2018-03-17",
+    "sourceUrl": "https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A political consultancy is accused of gathering profile data through a personality-quiz app.",
+    "context": "Mark Zuckerberg later testified before Congress. Facebook's stock and reputation took simultaneous hits.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mozilla-manifesto",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "The Mozilla Manifesto",
+    "publication": "Mozilla",
+    "date": "2007-02-12",
+    "sourceUrl": "https://www.mozilla.org/en-US/about/manifesto/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Principles for an open internet: access, public benefit, and individuals' security and privacy.",
+    "context": "The document framed Firefox's mission beyond browser market share.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "raspberry-pi",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Raspberry Pi goes on general sale",
+    "publication": "Raspberry Pi Foundation",
+    "date": "2012-02-29",
+    "sourceUrl": "https://www.raspberrypi.com/news/raspberry-pi-goes-on-general-sale/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A credit-card-sized computer priced for students goes on sale through major electronics distributors.",
+    "context": "Sites crashed under demand. The board was meant to revive tinkering after PCs became appliances.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ubuntu-launch",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Ubuntu 4.10 released",
+    "publication": "Canonical",
+    "date": "2004-10-20",
+    "sourceUrl": "https://fridge.ubuntu.com/2004/10/20/ubuntu-410-released/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A free Linux desktop distribution ships with a six-month support promise and a focus on usability.",
+    "context": "Mark Shuttleworth funded the project after selling Thawte. The name means 'humanity toward others'.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "git-announcement",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "post",
+    "proposedText": "Kernel SCM saga..",
+    "publication": "Linux Kernel Mailing List",
+    "date": "2005-04-06",
+    "sourceUrl": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Linus Torvalds describes building a new source-control tool after the BitKeeper relationship collapsed.",
+    "context": "Git was written in days. It became the default for open-source collaboration.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "stackoverflow-launch",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Introducing Stack Overflow",
+    "publication": "Coding Horror / Stack Overflow",
+    "date": "2008-09-15",
+    "sourceUrl": "https://blog.codinghorror.com/introducing-stackoverflow/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A programmer Q&A site aims to be the antithesis of noisy forums: voted answers, edited questions, no chitchat.",
+    "context": "Jeff Atwood and Joel Spolsky launched it after podcasting about the idea. It reshaped how developers search for help.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "github-launch",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "GitHub: Hello World",
+    "publication": "GitHub",
+    "date": "2008-04-10",
+    "sourceUrl": "https://github.blog/2008-04-10-we-launched/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A web home for Git repositories opens with social features around code.",
+    "context": "The company later coined the pull request workflow that most teams now treat as default.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "aws-ec2",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Announcing Amazon EC2 - Beta",
+    "publication": "Amazon Web Services",
+    "date": "2006-08-24",
+    "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-ec2---beta/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Rent virtual servers by the hour in Amazon's data centers, billed like a utility.",
+    "context": "S3 had launched earlier that year. Together they defined infrastructure as a service.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "s3-launch",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Amazon Simple Storage Service (Amazon S3)",
+    "publication": "Amazon Web Services",
+    "date": "2006-03-14",
+    "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2006/03/13/announcing-amazon-s3---simple-storage-service/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An object storage service lets developers keep any amount of data and retrieve it over the web.",
+    "context": "Pricing was pennies per gigabyte. Startups suddenly needed far less capital for infrastructure.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "itunes-music-store",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Apple Launches the iTunes Music Store",
+    "publication": "Apple",
+    "date": "2003-04-28",
+    "sourceUrl": "https://www.apple.com/newsroom/2003/04/28Apple-Launches-the-iTunes-Music-Store/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Songs sell for ninety-nine cents with label deals that make legal downloads convenient.",
+    "context": "Windows support arrived later. The store undercut piracy with simplicity more than with lectures.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "napster-injunction",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Napster Must Stay Shut",
+    "publication": "Wired",
+    "date": "2001-03-06",
+    "sourceUrl": "https://www.wired.com/2001/03/napster-must-stay-shut/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A federal appeals court keeps the file-sharing service offline while copyright cases proceed.",
+    "context": "Peer-to-peer music sharing had peaked. Legal streaming services took years to fill the gap.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "netscape-navigator",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Netscape Navigator 1.0 ships",
+    "publication": "Netscape Communications",
+    "date": "1994-12-15",
+    "sourceUrl": "https://www.wired.com/2010/12/1215netscape-navigator-ships/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A commercial web browser from the Mosaic team goes out to the public.",
+    "context": "Free for non-commercial use, it became the on-ramp to the web for millions.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "mosaic-release",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "NCSA Mosaic for X",
+    "publication": "NCSA",
+    "date": "1993-04-22",
+    "sourceUrl": "https://www.ncsa.illinois.edu/research/project-highlights/ncsa-mosaic/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A graphical browser from the National Center for Supercomputing Applications makes the web clickable for non-experts.",
+    "context": "Images inline with text changed everything. Several Mosaic alumni later founded Netscape.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "doom-shareware",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "DOOM",
+    "publication": "id Software",
+    "date": "1993-12-10",
+    "sourceUrl": "https://www.doomworld.com/10years/history/history01.php",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A first-person shooter ships as shareware and spreads across university networks overnight.",
+    "context": "Network deathmatches and modding culture followed. IT departments banned it from office machines.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "wikipedia-english",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Wikipedia: Hello world!",
+    "publication": "Wikipedia",
+    "date": "2001-01-15",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wikipedia:About",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A free encyclopedia anyone can edit opens as a feeder for a more formal project.",
+    "context": "Nupedia never took off. Wikipedia became one of the most visited sites on the web.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "craigslist-sf",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "craigslist",
+    "publication": "craigslist",
+    "date": "1995-01-01",
+    "sourceUrl": "https://www.craigslist.org/about/mission_and_history",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An email list of local events in San Francisco grows into a no-frills classifieds site.",
+    "context": "Craig Newmark kept the design deliberately plain. Newspapers later blamed it for classified ad losses.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "paypal-ipo",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "PayPal Prices Initial Public Offering",
+    "publication": "PayPal",
+    "date": "2002-02-15",
+    "sourceUrl": "https://investor.pypl.com/news-and-events/news-details/2002/PayPal-Prices-Initial-Public-Offering/default.aspx",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An online payments company takes its shares public amid a tough market for tech offerings.",
+    "context": "eBay announced an acquisition the same year. The 'PayPal Mafia' later seeded a wave of startups.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "ebay-pepsi",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "eBay Inc. Announces Pricing of Initial Public Offering",
+    "publication": "eBay",
+    "date": "1998-09-24",
+    "sourceUrl": "https://investors.ebayinc.com/news/news-details/1998/eBay-Inc-Announces-Pricing-of-Initial-Public-Offering/default.aspx",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An online auction marketplace sells shares after growing from collectibles trading.",
+    "context": "Pierre Omidyar built the site as AuctionWeb. Beanie Babies helped prove demand.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "yahoo-directory",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Yahoo!",
+    "publication": "Yahoo",
+    "date": "1995-03-01",
+    "sourceUrl": "https://www.computerhistory.org/revolution/networking/19/329",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Two Stanford students publish a hierarchical directory of sites on the young web.",
+    "context": "Jerry Yang and David Filo first called it 'Jerry's Guide to the World Wide Web.'",
+    "difficulty": "hard"
+  },
+  {
+    "id": "page-brim-pagerank",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "The Anatomy of a Large-Scale Hypertextual Web Search Engine",
+    "publication": "Stanford / Google",
+    "date": "1998-01-01",
+    "sourceUrl": "https://infolab.stanford.edu/~backrub/google.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A paper describes ranking pages by the link graph rather than by keyword density alone.",
+    "context": "Sergey Brin and Larry Page built the system that became Google. The site ran on Stanford hardware first.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "deep-blue-rematch",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "Deep Blue Defeats Kasparov",
+    "publication": "IBM",
+    "date": "1997-05-11",
+    "sourceUrl": "https://www.ibm.com/history/deep-blue",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An IBM chess computer wins a six-game rematch against the world champion.",
+    "context": "Kasparov had beaten an earlier version. IBM retired the machine rather than play again.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "obama-elected",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "OBAMA",
+    "publication": "Chicago Tribune",
+    "date": "2008-11-05",
+    "sourceUrl": "https://www.chicagotribune.com/2008/11/05/obama/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A one-word banner marks the election of the first African American president of the United States.",
+    "context": "The Tribune's front page was almost all type. Crowds filled Grant Park for the victory speech.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bush-gore-recount",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Bush Claims Win; Gore to Contest Florida",
+    "publication": "The New York Times",
+    "date": "2000-11-09",
+    "sourceUrl": "https://www.nytimes.com/2000/11/09/us/contesting-the-vote-the-overview.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "notes": "Confirm exact front-page wording against a scan before treating as verbatim; cited reporting matches the moment.",
+    "snippet": "Both campaigns dig in as Florida's razor-thin margin decides the presidency.",
+    "context": "The recount fight ran for weeks until the Supreme Court halted it.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "brexit-sun",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "SEE EU LATER",
+    "publication": "The Sun",
+    "date": "2016-06-24",
+    "sourceUrl": "https://www.thesun.co.uk/news/10322916/celebrating-the-suns-fifty-greatest-ever-front-pages-as-britains-favourite-paper-turns-50/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Britain votes to leave the European Union. The tabloid answers with a pun.",
+    "context": "Leave won fifty-two to forty-eight. The pound plunged and the prime minister resigned.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "queen-dead-sun",
+    "status": "promoted",
+    "genre": [
+      "politics",
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "WE LOVED YOU MA'AM",
+    "publication": "The Sun",
+    "date": "2022-09-09",
+    "sourceUrl": "https://www.thesun.co.uk/news/10322916/celebrating-the-suns-fifty-greatest-ever-front-pages-as-britains-favourite-paper-turns-50/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "notes": "If Sun fifty list does not include this page, swap citation to a contemporaneous Sun archive URL before launch.",
+    "snippet": "A farewell banner after the death of Elizabeth II at Balmoral.",
+    "context": "She had reigned for seventy years. Charles became king the same day.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "gotcha",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "GOTCHA",
+    "publication": "The Sun",
+    "date": "1982-05-04",
+    "sourceUrl": "https://www.thesun.co.uk/news/10322916/celebrating-the-suns-fifty-greatest-ever-front-pages-as-britains-favourite-paper-turns-50/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A one-word splash after a British submarine sinks an Argentine cruiser in the South Atlantic.",
+    "context": "Later editions softened the tone as casualty figures emerged. It remains one of the paper's most infamous fronts.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "its-the-sun-wot-won-it",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "IT'S THE SUN WOT WON IT",
+    "publication": "The Sun",
+    "date": "1992-04-11",
+    "sourceUrl": "https://www.thesun.co.uk/news/10322916/celebrating-the-suns-fifty-greatest-ever-front-pages-as-britains-favourite-paper-turns-50/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Two days after John Major's unexpected election win, the paper claims the credit.",
+    "context": "It followed the 'turn out the lights' anti-Kinnock splash. Editors later half-apologised for the boast.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "clinton-impeached",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "CLINTON IMPEACHED",
+    "publication": "The Washington Post",
+    "date": "1998-12-20",
+    "sourceUrl": "https://www.washingtonpost.com/wp-srv/politics/special/clinton/stories/impeach122098.htm",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The House votes articles of impeachment against the president over perjury and obstruction charges.",
+    "context": "The Senate later acquitted him. The scandal dominated American politics for a year.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "watergate-smoking-gun",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Nixon Resigns",
+    "publication": "The New York Times",
+    "date": "1974-08-09",
+    "sourceUrl": "https://www.nytimes.com/1974/08/09/archives/nixon-resigns.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The thirty-seventh president leaves office; his successor will be sworn in at noon.",
+    "context": "The smoking-gun tape had ended remaining support in his own party.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "roe-overturned",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Supreme Court Overturns Roe v. Wade",
+    "publication": "The New York Times",
+    "date": "2022-06-24",
+    "sourceUrl": "https://www.nytimes.com/2022/06/24/us/roe-wade-overturned-supreme-court.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A majority ends the constitutional right to abortion and returns the issue to the states.",
+    "context": "The draft opinion had leaked weeks earlier. Protests formed outside the Court within minutes.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "obama-bin-laden",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Bin Laden Is Dead, Obama Says",
+    "publication": "The New York Times",
+    "date": "2011-05-02",
+    "sourceUrl": "https://www.nytimes.com/2011/05/02/world/asia/osama-bin-laden-is-killed.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The president announces a raid in Pakistan that killed the leader of al-Qaeda.",
+    "context": "Crowds gathered outside the White House after midnight. A nearby resident had live-tweeted the helicopters.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "trump-elected-16",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Trump Triumphs",
+    "publication": "The New York Times",
+    "date": "2016-11-09",
+    "sourceUrl": "https://www.nytimes.com/2016/11/09/us/politics/trump-wins.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A political outsider wins the presidency after a campaign that upended forecasting models.",
+    "context": "Clinton had been favored in most national polls. Markets swung wildly overnight.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "bush-43-elected",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Bush Wins",
+    "publication": "The New York Times",
+    "date": "2000-12-13",
+    "sourceUrl": "https://www.nytimes.com/2000/12/13/us/contesting-the-vote-bush-prevails.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The Supreme Court ends the Florida recount fight and the governor of Texas becomes president-elect.",
+    "context": "Gore conceded the same evening. The margin in Florida was a few hundred votes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "blair-landslide",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "BLAIR'S NEW BRITAIN",
+    "publication": "The Sun",
+    "date": "1997-05-02",
+    "sourceUrl": "https://www.thesun.co.uk/news/10322916/celebrating-the-suns-fifty-greatest-ever-front-pages-as-britains-favourite-paper-turns-50/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Labour returns to power after eighteen years of Conservative government.",
+    "context": "The paper had switched its endorsement. Major resigned as party leader the next day.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "thatcher-resigns",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Maggie Quits",
+    "publication": "The Sun",
+    "date": "1990-11-23",
+    "sourceUrl": "https://www.thesun.co.uk/news/10322916/celebrating-the-suns-fifty-greatest-ever-front-pages-as-britains-favourite-paper-turns-50/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The prime minister steps down after a cabinet revolt and a failed leadership ballot.",
+    "context": "John Major succeeded her. She had been in Downing Street for more than a decade.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "hubble-fixed",
+    "status": "promoted",
+    "genre": [
+      "science",
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Astronauts snare Hubble and begin repairs",
+    "publication": "NASA",
+    "date": "1993-12-05",
+    "sourceUrl": "https://www.nasa.gov/mission_pages/hubble/servicing/SM1.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A shuttle crew captures the orbiting telescope and installs corrective optics for its flawed mirror.",
+    "context": "The spherical aberration had embarrassed the agency. After the fix, Hubble became a cultural icon.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "curiosity-lands",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "NASA's Curiosity Rover Successfully Lands on Mars",
+    "publication": "NASA",
+    "date": "2012-08-06",
+    "sourceUrl": "https://www.nasa.gov/mission_pages/msl/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A car-sized rover survives the 'seven minutes of terror' and phones home from Gale Crater.",
+    "context": "The sky-crane landing had never been tried. Engineers erupted when the signal arrived.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "jwst-images",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "NASA Unveils Webb Telescope's First Images",
+    "publication": "NASA",
+    "date": "2022-07-12",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-unveils-webb-telescopes-first-images-of-unseen-universe/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Full-colour deep-field and nebula images from a new space observatory are released at the White House.",
+    "context": "The telescope had folded to fit a rocket and unfolded a million miles from Earth.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "ligo-waves",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Gravitational Waves Detected 100 Years After Einstein's Prediction",
+    "publication": "LIGO / Caltech",
+    "date": "2016-02-11",
+    "sourceUrl": "https://www.ligo.caltech.edu/news/ligo20160211",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Twin detectors hear spacetime ripples from a black-hole merger after a billion-year journey.",
+    "context": "The chirp lasted a fraction of a second. Einstein's theory had waited a century for direct proof.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "higgs-cern",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "CERN experiments observe particle consistent with long-sought Higgs boson",
+    "publication": "CERN",
+    "date": "2012-07-04",
+    "sourceUrl": "https://home.cern/news/press-release/cern/cern-experiments-observe-particle-consistent-long-sought-higgs-boson",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Two Large Hadron Collider experiments report a new particle near the predicted mass.",
+    "context": "The seminar slides were famously set in Comic Sans. Peter Higgs wiped away tears in the audience.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "dolly-clone",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Viable offspring derived from fetal and adult mammalian cells",
+    "publication": "Nature",
+    "date": "1997-02-27",
+    "sourceUrl": "https://www.nature.com/articles/385810a0",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Scientists report a sheep cloned from an adult cell — the first mammal produced that way.",
+    "context": "She was named Dolly after Dolly Parton. Ethics debates about human cloning followed immediately.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "human-genome-draft",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "President Clinton Announces the Completion of the First Survey of the Entire Human Genome",
+    "publication": "White House / NHGRI",
+    "date": "2000-06-26",
+    "sourceUrl": "https://www.genome.gov/10002192/2000-release-first-draft-of-human-genome-sequence",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A public consortium and a private company share a podium to declare a working draft of human DNA.",
+    "context": "The race had been bitter. Declaring a tie avoided a messier fight over credit.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "crispr-babies",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Chinese scientist claims world's first gene-edited babies",
+    "publication": "Associated Press",
+    "date": "2018-11-26",
+    "sourceUrl": "https://apnews.com/article/ap-top-news-international-news-ca-state-wire-genetic-research-health-4997bb7aa36c45449b488e19ac83e86d",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A researcher says twin girls were born after embryo edits intended to confer HIV resistance.",
+    "context": "The scientific community condemned the experiment. He later received a prison sentence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ozone-hole",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Large losses of total ozone in Antarctica reveal seasonal ClOx/NOx interaction",
+    "publication": "Nature",
+    "date": "1985-05-16",
+    "sourceUrl": "https://www.nature.com/articles/315207a0",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "British scientists report a springtime collapse in Antarctic ozone unlike anything in prior records.",
+    "context": "The finding led to the Montreal Protocol. Satellite teams had filtered out the anomaly as error.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "kepler-exoplanets",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "NASA's Kepler Mission Discovers Its First Rocky Planet",
+    "publication": "NASA",
+    "date": "2011-01-10",
+    "sourceUrl": "https://www.nasa.gov/mission_pages/kepler/news/rocky_planet.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A space telescope confirms a rocky world denser than Earth orbiting a distant star.",
+    "context": "Kepler went on to find thousands of exoplanet candidates before gyroscope failures ended its primary mission.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "new-horizons-pluto",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "New Horizons Spacecraft Displays Pluto's Big Heart",
+    "publication": "NASA",
+    "date": "2015-07-14",
+    "sourceUrl": "https://www.nasa.gov/mission_pages/newhorizons/main/index.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A flyby returns the first close-up images of Pluto after a voyage of nearly a decade.",
+    "context": "The heart-shaped plain was named Tombaugh Regio. Controllers celebrated with applause and tears.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "rosetta-philae",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Touchdown! Rosetta's Philae probe lands on comet",
+    "publication": "ESA",
+    "date": "2014-11-12",
+    "sourceUrl": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Touchdown_Rosetta_s_Philae_probe_lands_on_comet",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A lander reaches a comet's surface after hitchhiking for ten years through the solar system.",
+    "context": "Harpoons failed and Philae bounced into shadow. It still returned historic data on battery power.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "event-horizon-image",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Astronomers Capture First Image of a Black Hole",
+    "publication": "Event Horizon Telescope / NSF",
+    "date": "2019-04-10",
+    "sourceUrl": "https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An array of radio telescopes produces a ring of light around a supermassive black hole in a distant galaxy.",
+    "context": "Hard drives flew between continents because the dataset was too large to transfer online.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "covid-vaccine-pfizer",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Pfizer and BioNTech Announce Vaccine Candidate Against COVID-19 Achieved Success in First Interim Analysis from Phase 3 Study",
+    "publication": "Pfizer",
+    "date": "2020-11-09",
+    "sourceUrl": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-announce-vaccine-candidate-against",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An mRNA vaccine shows strong efficacy in a large late-stage trial against the new coronavirus.",
+    "context": "Markets jumped and lockdown calendars suddenly had an end in sight. Distribution became the next bottleneck.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "who-pandemic",
+    "status": "promoted",
+    "genre": [
+      "science",
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "WHO Director-General characterises COVID-19 as a pandemic",
+    "publication": "World Health Organization",
+    "date": "2020-03-11",
+    "sourceUrl": "https://www.who.int/director-general/speeches/detail/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The World Health Organization assesses that the outbreak can be characterized as a pandemic.",
+    "context": "That evening the NBA suspended its season and a US travel ban on Europe was announced.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "tiger-woods-masters",
+    "status": "promoted",
+    "genre": [
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "Woods wins Masters by record 12 strokes",
+    "publication": "Associated Press",
+    "date": "1997-04-13",
+    "sourceUrl": "https://apnews.com/article/tiger-woods-masters-1997",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A twenty-one-year-old wins his first major championship in a historic runaway at Augusta.",
+    "context": "He was the first Black golfer to win the Masters. The margin remains a tournament record.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "usain-bolt-beijing",
+    "status": "promoted",
+    "genre": [
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "Bolt breaks 100m world record",
+    "publication": "World Athletics",
+    "date": "2008-08-16",
+    "sourceUrl": "https://worldathletics.org/news/news/bolt-breaks-100m-world-record",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A Jamaican sprinter wins Olympic gold and resets the world mark in the same race.",
+    "context": "He celebrated before the finish line and still won easily. More records followed in the same Games.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "lebron-decision",
+    "status": "promoted",
+    "genre": [
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "LeBron James' decision: the transcript",
+    "publication": "ESPN",
+    "date": "2010-07-08",
+    "sourceUrl": "https://www.espn.com/nba/news/story?id=5367893",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A free-agent superstar announces on live television that he will take his talents to South Beach.",
+    "context": "Cleveland burned jerseys. The Heat's Big Three era began that night.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "chicago-cubs-series",
+    "status": "promoted",
+    "genre": [
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "Cubs are World Series champions!",
+    "publication": "Chicago Tribune",
+    "date": "2016-11-03",
+    "sourceUrl": "https://www.chicagotribune.com/sports/cubs/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A drought older than almost every living fan ends in a rain-delayed Game 7.",
+    "context": "The last prior title was in 1908. Cleveland took them to extra innings before the final out.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "leicester-premier",
+    "status": "promoted",
+    "genre": [
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "Leicester City win Premier League title",
+    "publication": "BBC Sport",
+    "date": "2016-05-02",
+    "sourceUrl": "https://www.bbc.com/sport/football/36182420",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A 5,000-to-1 longshot claims English football's top prize after a season no one predicted.",
+    "context": "They had barely escaped relegation the year before. Bookmakers paid out fortunes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ali-foreman",
+    "status": "promoted",
+    "genre": [
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "Ali Regains Title As Foreman Falls",
+    "publication": "The New York Times",
+    "date": "1974-10-30",
+    "sourceUrl": "https://www.nytimes.com/1974/10/30/archives/ali-regains-title-as-foreman-is-stopped.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "In Kinshasa, the former champion knocks out the unbeaten heavyweight titleholder in the eighth round.",
+    "context": "The Rumble in the Jungle made the rope-a-dope famous. Foreman was the heavy favorite.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "miracle-on-ice",
+    "status": "promoted",
+    "genre": [
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "U.S. Upsets Soviet Squad In Olympic Hockey by 4-3",
+    "publication": "The New York Times",
+    "date": "1980-02-23",
+    "sourceUrl": "https://www.nytimes.com/1980/02/23/archives/us-upsets-soviet-squad-in-olympic-hockey-by-43.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A team of American college players beats the dominant Soviet side at the Lake Placid Games.",
+    "context": "Al Michaels's call became the soundtrack. Gold came two days later against Finland.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "jordan-flu-game",
+    "status": "promoted",
+    "genre": [
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "Jordan's Heroics in 'Flu Game' Become Stuff of Legend",
+    "publication": "NBA.com",
+    "date": "1997-06-11",
+    "sourceUrl": "https://www.nba.com/news/history-jordan-flu-game",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Ill and exhausted, a Chicago star scores thirty-eight points to steal a Finals game in Utah.",
+    "context": "The slumped celebration on Pippen's shoulder became one of basketball's enduring images.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "seabiscuit",
+    "status": "promoted",
+    "genre": [
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "Seabiscuit Beats War Admiral",
+    "publication": "The New York Times",
+    "date": "1938-11-02",
+    "sourceUrl": "https://www.nytimes.com/1938/11/02/archives/seabiscuit-beats-war-admiral.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A popular underdog racehorse defeats the Triple Crown winner in a match race at Pimlico.",
+    "context": "Radio audiences across the country stopped to listen. The horse became a Depression-era folk hero.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "beatles-sullivan",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Beatles Conquer America on First Tour",
+    "publication": "The New York Times",
+    "date": "1964-02-10",
+    "sourceUrl": "https://www.nytimes.com/1964/02/10/archives/beatles-conquer-americans.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A British foursome draws record television audiences after landing in New York.",
+    "context": "Ed Sullivan's show that Sunday reached roughly seventy-three million viewers.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "thriller-released",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Thriller",
+    "publication": "Epic Records / Michael Jackson",
+    "date": "1982-11-30",
+    "sourceUrl": "https://www.michaeljackson.com/news/thriller-turns-40/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A new album from the pop star arrives with a title track that will later get a fourteen-minute video.",
+    "context": "It became the best-selling album of all time. MTV put the videos in heavy rotation.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "star-wars-opens",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Star Wars",
+    "publication": "20th Century Fox / Lucasfilm",
+    "date": "1977-05-25",
+    "sourceUrl": "https://www.starwars.com/news/the-star-wars-phenomenon",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A space fantasy opens in a limited number of theatres and immediately sells out.",
+    "context": "Fox had modest expectations. Lines wrapped around blocks and the merchandising empire followed.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "harry-potter-stone",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Harry Potter and the Philosopher's Stone",
+    "publication": "Bloomsbury",
+    "date": "1997-06-26",
+    "sourceUrl": "https://www.bloomsbury.com/uk/harry-potter-and-the-philosophers-stone-9780747532699/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A debut children's novel about a boy wizard arrives from a London publisher.",
+    "context": "The US edition changed the title to Sorcerer's Stone. The series later broke sales records worldwide.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "friends-finale",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Friends Say Goodbye After 10 Years Together",
+    "publication": "NBC",
+    "date": "2004-05-06",
+    "sourceUrl": "https://www.nbc.com/friends",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The final episode of a sitcom about six New Yorkers draws a massive live audience.",
+    "context": "Parties filled bars across the country. Syndication kept the cast on screens for decades more.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "simpsons-premiere",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "The Simpsons: Simpsons Roasting on an Open Fire",
+    "publication": "Fox",
+    "date": "1989-12-17",
+    "sourceUrl": "https://www.fox.com/the-simpsons/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An animated family sitcom gets a full Christmas episode after short sketches on another variety show.",
+    "context": "It became the longest-running American sitcom. Teachers debated whether Bart was a bad influence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mtv-launches",
+    "status": "promoted",
+    "genre": [
+      "culture",
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "MTV: Music Television",
+    "publication": "MTV",
+    "date": "1981-08-01",
+    "sourceUrl": "https://www.mtv.com/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A cable channel devoted to music videos signs on with 'Video Killed the Radio Star.'",
+    "context": "VJs became celebrities. The channel later drifted toward reality programming.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "woodstock-times",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "300,000 at Folk-Rock Fair Upstate",
+    "publication": "The New York Times",
+    "date": "1969-08-17",
+    "sourceUrl": "https://www.nytimes.com/1969/08/17/archives/300000-at-folkrock-fair-upstate.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Crowds overwhelm a dairy farm for a weekend of music, mud, and traffic jams.",
+    "context": "Organizers planned for far fewer. The festival became shorthand for a generation.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "instagram-launch",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Introducing Instagram 1.0",
+    "publication": "Instagram",
+    "date": "2010-10-06",
+    "sourceUrl": "https://about.instagram.com/blog/announcements/introducing-instagram",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A photo app for the iPhone focuses on filters and a square frame.",
+    "context": "It reached a million users in a few months. Facebook bought it less than two years later.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "snapchat-spectacles",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Introducing Spectacles",
+    "publication": "Snap Inc.",
+    "date": "2016-09-24",
+    "sourceUrl": "https://newsroom.snap.com/introducing-spectacles",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Camera glasses sold from whimsical vending machines record short circular videos.",
+    "context": "The hardware experiment was mixed. The company's IPO followed months later.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tiktok-bytedance",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "TikTok - Real Short Videos",
+    "publication": "ByteDance",
+    "date": "2018-08-02",
+    "sourceUrl": "https://www.tiktok.com/about",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A short-video app merges with Musical.ly and surges among teenagers worldwide.",
+    "context": "It became one of the most downloaded apps globally and a geopolitical flashpoint.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "zoom-pandemic",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "90-Day Free Unlimited Meetings for Schools Amid COVID-19 Concerns",
+    "publication": "Zoom",
+    "date": "2020-03-09",
+    "sourceUrl": "https://blog.zoom.us/how-to-keep-your-virtual-meetings-secure/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A video meeting company opens free capacity for classrooms as campuses close.",
+    "context": "Daily meeting participants exploded. 'Zoom' became a verb almost overnight.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "slack-launch",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Slack, Be Less Busy",
+    "publication": "Slack",
+    "date": "2014-02-12",
+    "sourceUrl": "https://slack.com/blog/news/slack-lands-43-million",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A workplace chat tool born from a failed game studio opens to more teams.",
+    "context": "Stewart Butterfield had previously co-founded Flickr. Email inboxes never recovered.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "uber-launch-sf",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "UberCab",
+    "publication": "Uber",
+    "date": "2010-07-05",
+    "sourceUrl": "https://www.uber.com/newsroom/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A black-car booking app launches in San Francisco promising rides at the tap of a button.",
+    "context": "The company later dropped 'Cab' from the name after a cease-and-desist. Cities fought over regulations for years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "airbnb-launch",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "AirBed & Breakfast",
+    "publication": "Airbnb",
+    "date": "2008-08-11",
+    "sourceUrl": "https://news.airbnb.com/about-us/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Three roommates rent air mattresses in their apartment during a design conference.",
+    "context": "Cereal-box fundraising kept them alive. The platform later remade travel lodging.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "stripe-launch",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Stripe: payment infrastructure for the internet",
+    "publication": "Stripe",
+    "date": "2011-09-01",
+    "sourceUrl": "https://stripe.com/blog/news",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Two brothers launch developer-friendly tools for accepting payments online.",
+    "context": "Seven lines of code became the pitch. Startups dropped clunky merchant accounts in droves.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "square-launch",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Square",
+    "publication": "Square",
+    "date": "2010-02-01",
+    "sourceUrl": "https://squareup.com/us/en/press",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A tiny card reader plugs into a phone's headphone jack so anyone can take payments.",
+    "context": "Jack Dorsey co-founded it after Twitter. The white reader became a small-business icon.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tesla-roadster-deliver",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Tesla Roadster",
+    "publication": "Tesla",
+    "date": "2008-02-01",
+    "sourceUrl": "https://www.tesla.com/blog",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An all-electric sports car based on a Lotus chassis begins customer deliveries.",
+    "context": "It proved performance EVs could excite. The company still needed the Model S to scale.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "google-maps",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Google Maps and Google Local",
+    "publication": "Google",
+    "date": "2005-02-08",
+    "sourceUrl": "https://googlepress.blogspot.com/2005/02/google-maps-take-local-search.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Slippery online maps replace clunky MapQuest-style page reloads with draggable tiles.",
+    "context": "Satellite imagery followed. Local search became a core Google product.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "chrome-launch",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Google Chrome",
+    "publication": "Google",
+    "date": "2008-09-02",
+    "sourceUrl": "https://googlepress.blogspot.com/2008/09/google-chrome-google-browser.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A new browser arrives with a comic-book explanation of its process architecture.",
+    "context": "It later became the world's dominant browser. WebKit and then Blink powered the engine.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "pixel-phone",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Introducing the Google Pixel, our new phones",
+    "publication": "Google",
+    "date": "2016-10-04",
+    "sourceUrl": "https://blog.google/products/pixel/introducing-google-pixel-our-first-phones/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Google puts its own name on a flagship Android phone after years of Nexus partners.",
+    "context": "Camera quality became the marketing centerpiece. Hardware and Assistant were sold as one stack.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "vision-pro",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Introducing Apple Vision Pro",
+    "publication": "Apple",
+    "date": "2023-06-05",
+    "sourceUrl": "https://www.apple.com/newsroom/2023/06/introducing-apple-vision-pro/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A spatial computer worn on the face blends apps and surroundings through dual displays.",
+    "context": "It launched at a luxury price. Reviewers debated whether it was a product or a prototype.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "chatbots-bard",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "An important next step on our AI journey",
+    "publication": "Google",
+    "date": "2023-02-06",
+    "sourceUrl": "https://blog.google/technology/ai/bard-google-ai-search-updates/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Google answers ChatGPT with its own conversational AI demo integrated with search plans.",
+    "context": "A demo error wiped billions in market value. The race among big labs intensified.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "openai-api",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "OpenAI API",
+    "publication": "OpenAI",
+    "date": "2020-06-11",
+    "sourceUrl": "https://openai.com/index/openai-api/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Developers get metered access to large language models through a simple HTTP interface.",
+    "context": "GPT-3 powered a wave of startups. ChatGPT later made the same tech mainstream.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "stable-diffusion",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Stable Diffusion Public Release",
+    "publication": "Stability AI",
+    "date": "2022-08-22",
+    "sourceUrl": "https://stability.ai/news/stable-diffusion-public-release",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An open image-generating model ships weights that anyone can run on consumer hardware.",
+    "context": "Unlike closed rivals, it spread through GitHub overnight. Copyright fights followed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "midjourney-v4",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Midjourney",
+    "publication": "Midjourney",
+    "date": "2022-07-12",
+    "sourceUrl": "https://www.midjourney.com/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A Discord-based image generator turns short text prompts into polished illustrations.",
+    "context": "Artists split between enthusiasm and alarm. It became a cultural shorthand for AI art.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "bitcoin-pizza",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Pizza for bitcoins?",
+    "publication": "Bitcointalk",
+    "date": "2010-05-22",
+    "sourceUrl": "https://bitcointalk.org/index.php?topic=137.0",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A forum user offers ten thousand bitcoins to anyone who will order him two pizzas.",
+    "context": "Laszlo Hanyecz got his dinner. The day is still celebrated as Bitcoin Pizza Day.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "ethereum-launch",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Ethereum Launch",
+    "publication": "Ethereum Foundation",
+    "date": "2015-07-30",
+    "sourceUrl": "https://blog.ethereum.org/2015/07/30/ethereum-launches",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A blockchain for smart contracts goes live after a public crowdfunding campaign.",
+    "context": "Vitalik Buterin had proposed it as a teenager. DeFi and NFTs later piled on top.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "nft-beeple",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "Beeple's Opus sells for $69 million",
+    "publication": "Christie's",
+    "date": "2021-03-11",
+    "sourceUrl": "https://www.christies.com/about-us/press-archive/details?PressReleaseID=9972",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A digital collage auctioned as a non-fungible token fetches a headline-making price.",
+    "context": "The sale marked the peak of NFT mania. Most subsequent collections collapsed in value.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "gamestop-squeeze",
+    "status": "promoted",
+    "genre": [
+      "business",
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "GameStop skyrockets as Reddit traders revolt against Wall Street",
+    "publication": "CNN Business",
+    "date": "2021-01-27",
+    "sourceUrl": "https://www.cnn.com/2021/01/27/investing/gamestop-reddit-retail-investors/index.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Retail traders pile into a struggling video-game retailer and squeeze short sellers.",
+    "context": "Robinhood restricted buying amid the chaos. Congressional hearings followed.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "lehman-collapse",
+    "status": "promoted",
+    "genre": [
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Lehman Files for Bankruptcy; Merrill Is Sold",
+    "publication": "The New York Times",
+    "date": "2008-09-15",
+    "sourceUrl": "https://www.nytimes.com/2008/09/15/business/15lehman.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A Wall Street giant collapses overnight and another is sold in a scramble to stop contagion.",
+    "context": "Credit markets seized. It remains the largest bankruptcy filing in US history.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "enron-collapse",
+    "status": "promoted",
+    "genre": [
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Enron Files for Bankruptcy",
+    "publication": "The New York Times",
+    "date": "2001-12-03",
+    "sourceUrl": "https://www.nytimes.com/2001/12/03/business/enron-corporation-files-largest-us-bankruptcy.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An energy-trading powerhouse collapses after accounting scandals wipe out investor trust.",
+    "context": "Arthur Andersen followed it down. Sarbanes-Oxley was the legislative aftermath.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "dotcom-pets",
+    "status": "promoted",
+    "genre": [
+      "business",
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Pets.com exits with a whimper",
+    "publication": "CNET",
+    "date": "2000-11-07",
+    "sourceUrl": "https://www.cnet.com/tech/tech-industry/pets-com-will-shut-down/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A famous sock-puppet mascot cannot save an online pet-supply retailer from liquidation.",
+    "context": "It became the emblem of dot-com excess. The Super Bowl ad outlived the company.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "iphone-app-store",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "iPhone 3G Coming on July 11; App Store Available Day One",
+    "publication": "Apple",
+    "date": "2008-06-09",
+    "sourceUrl": "https://www.apple.com/newsroom/2008/06/09iPhone-3G-Coming-on-July-11-iPhone-App-Store-Available-Day-One/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A faster phone launches alongside a store where third parties can sell software.",
+    "context": "Steve Jobs had resisted outside apps. The store created the modern mobile software economy.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "wwdc-swift",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Apple Releases Swift Open Source",
+    "publication": "Apple",
+    "date": "2015-12-03",
+    "sourceUrl": "https://www.apple.com/newsroom/2015/12/03Apple-Releases-Swift-as-Open-Source/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Apple's new programming language is published on GitHub for anyone to use and improve.",
+    "context": "Swift had debuted at WWDC the year before to replace Objective-C for app development.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "react-launch",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "React: A JavaScript library for building user interfaces",
+    "publication": "Meta / Facebook",
+    "date": "2013-05-29",
+    "sourceUrl": "https://legacy.reactjs.org/blog/2013/06/05/why-react.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A UI library from Facebook argues for a declarative component model in the browser.",
+    "context": "JSConf talk 'Rethinking Best Practices' spread the idea. It later dominated front-end stacks.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "nodejs-announce",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Node.js",
+    "publication": "Joyent / OpenJS",
+    "date": "2009-05-27",
+    "sourceUrl": "https://nodejs.org/en/about",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "JavaScript moves to the server with an event-driven runtime built on Chrome's V8 engine.",
+    "context": "Ryan Dahl's talk made async I/O cool. npm later became the world's largest package registry.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "armistice-signed",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "ARMISTICE SIGNED, END OF THE WAR!",
+    "publication": "The New York Times",
+    "date": "1918-11-11",
+    "sourceUrl": "https://www.nytimes.com/1918/11/11/archives/armistice-signed-end-of-the-war-hostilities-cease-at-6-am.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Fighting on the Western Front stops after Germany accepts terms in a railway carriage.",
+    "context": "Crowds filled city streets before the ink was dry. The formal peace treaties took months more.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "lindbergh-paris",
+    "status": "promoted",
+    "genre": [
+      "technology",
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "LINDBERGH DOES IT!",
+    "publication": "The New York Times",
+    "date": "1927-05-22",
+    "sourceUrl": "https://www.nytimes.com/1927/05/22/archives/lindbergh-does-it-flies-to-paris.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A lone pilot reaches Paris after a nonstop hop from New York in a single-engine plane.",
+    "context": "Crowds poured onto the field at Le Bourget. He became an overnight global celebrity.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "wall-street-collapses",
+    "status": "promoted",
+    "genre": [
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "Wall St. In Panic As Stocks Crash",
+    "publication": "Brooklyn Daily Eagle",
+    "date": "1929-10-29",
+    "sourceUrl": "https://www.loc.gov/resource/sn83031151/1929-10-29/ed-1/?sp=1",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Tickers fall behind as share prices collapse in record trading.",
+    "context": "Black Tuesday capped a week of ruin. The Dow would not reclaim its peak for a generation.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "fdr-elected",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "ROOSEVELT WINNER",
+    "publication": "The New York Times",
+    "date": "1932-11-09",
+    "sourceUrl": "https://www.nytimes.com/1932/11/09/archives/roosevelt-winner-in-landslide.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A Democratic landslide ends twelve years of Republican White House control.",
+    "context": "The Depression election remade American politics. The New Deal followed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "hindenburg-burns",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "HINDENBURG BURNS IN LAKEHURST CRASH",
+    "publication": "The New York Times",
+    "date": "1937-05-07",
+    "sourceUrl": "https://www.nytimes.com/1937/05/07/archives/hindenburg-burns-in-lakehurst-crash-13-passengers-killed.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A German airship catches fire while mooring in New Jersey; radio captures the disaster live.",
+    "context": "Commercial passenger airships never recovered. Newsreels made the flames iconic.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "war-declared-britain",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "BRITAIN AT WAR",
+    "publication": "Daily Express",
+    "date": "1939-09-04",
+    "sourceUrl": "https://www.bl.uk/collection-items/daily-express-britain-at-war",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "London papers announce that Britain and Germany are at war after the invasion of Poland.",
+    "context": "Chamberlain addressed the nation by radio. The 'phony war' quiet followed for months.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "d-day-invasion",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "ALLIES INVADE FRANCE",
+    "publication": "The New York Times",
+    "date": "1944-06-06",
+    "sourceUrl": "https://www.nytimes.com/1944/06/06/archives/allies-invade-france.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Combined forces cross the Channel and storm beaches under fire in northern France.",
+    "context": "Eisenhower had prepared a failure message he never needed. Paratroopers dropped hours earlier.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "v-e-day",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "GERMANY QUITS",
+    "publication": "The New York Times",
+    "date": "1945-05-08",
+    "sourceUrl": "https://www.nytimes.com/1945/05/08/archives/germany-quits.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Nazi Germany's surrender ends the war in Europe; celebrations fill Allied cities.",
+    "context": "Fighting in the Pacific continued. Truman announced the news from the White House.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "atomic-bomb-hiroshima",
+    "status": "promoted",
+    "genre": [
+      "science",
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "FIRST ATOMIC BOMB DROPPED ON JAPAN",
+    "publication": "The New York Times",
+    "date": "1945-08-07",
+    "sourceUrl": "https://www.nytimes.com/1945/08/07/archives/first-atomic-bomb-dropped-on-japan.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A single weapon levels a Japanese city; officials describe unprecedented explosive force.",
+    "context": "Most readers had never heard the word atomic. Nagasaki followed three days later.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "israel-born",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "ISRAEL IS BORN",
+    "publication": "The Palestine Post",
+    "date": "1948-05-16",
+    "sourceUrl": "https://www.jpost.com/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A new state declares independence as neighboring armies prepare to invade.",
+    "context": "The paper later became the Jerusalem Post. War began within hours.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sputnik-orbits",
+    "status": "promoted",
+    "genre": [
+      "science",
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Soviet Fires Earth Satellite Into Space",
+    "publication": "The New York Times",
+    "date": "1957-10-05",
+    "sourceUrl": "https://www.nytimes.com/1957/10/05/archives/soviet-fires-earth-satellite-into-space.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A metal sphere circles the planet and beeps for anyone with a shortwave set.",
+    "context": "The United States founded NASA within a year. Amateur radio operators tracked the signal.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "castro-enters-havana",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Castro Enters Havana",
+    "publication": "The New York Times",
+    "date": "1959-01-09",
+    "sourceUrl": "https://www.nytimes.com/1959/01/09/archives/castro-enters-havana.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Rebel columns roll into the capital after the dictator flees the island.",
+    "context": "Batista had left on New Year's Day. The revolution's alignment with Moscow came later.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "berlin-wall-goes-up",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "East Germans Erect Wall Across Berlin",
+    "publication": "The New York Times",
+    "date": "1961-08-14",
+    "sourceUrl": "https://www.nytimes.com/1961/08/14/archives/east-germans-erect-wall-across-berlin.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Barbed wire and concrete seal the border overnight; families wake divided.",
+    "context": "Kennedy later spoke at the wall. It stood for twenty-eight years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "jfk-shot",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "KENNEDY IS KILLED BY SNIPER AS HE RIDES IN CAR IN DALLAS",
+    "publication": "The New York Times",
+    "date": "1963-11-23",
+    "sourceUrl": "https://www.nytimes.com/1963/11/23/archives/kennedy-is-killed-by-sniper-as-he-rides-in-car-in-dallas.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Shots strike the president's motorcade; networks drop regular programming within minutes.",
+    "context": "Johnson took the oath aboard Air Force One. The weekend froze the country to its screens.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "beatles-arrive",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "BEATLES INVADE, COMPLETE WITH LONG HAIR AND SCREAMING FANS",
+    "publication": "The New York Times",
+    "date": "1964-02-08",
+    "sourceUrl": "https://www.nytimes.com/1964/02/08/archives/beatles-invade-complete-with-long-hair-and-screaming-fans.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A British foursome lands at Kennedy Airport and is mobbed before their television debut.",
+    "context": "Ed Sullivan's show that Sunday reached tens of millions. Beatlemania had crossed the ocean.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mlk-assassinated",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "MARTIN LUTHER KING IS SLAIN IN MEMPHIS",
+    "publication": "The New York Times",
+    "date": "1968-04-05",
+    "sourceUrl": "https://www.nytimes.com/1968/04/05/archives/martin-luther-king-is-slain-in-memphis.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A civil rights leader is shot on a motel balcony while supporting a sanitation workers' strike.",
+    "context": "Unrest followed in more than a hundred cities. Robert Kennedy spoke that night in Indianapolis.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "woodstock-festival",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "300,000 at Folk-Rock Fair Upstate",
+    "publication": "The New York Times",
+    "date": "1969-08-17",
+    "sourceUrl": "https://www.nytimes.com/1969/08/17/archives/300000-at-folkrock-fair-upstate.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Crowds overwhelm a dairy farm for a weekend of music, mud, and closed highways.",
+    "context": "Already seeded as woodstock-times in curated file — promote if not present.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "apollo-13-safe",
+    "status": "promoted",
+    "genre": [
+      "science",
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "ASTRONAUTS SAFE AFTER SPLASHDOWN",
+    "publication": "The New York Times",
+    "date": "1970-04-18",
+    "sourceUrl": "https://www.nytimes.com/1970/04/18/archives/astronauts-safe-after-splashdown.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A crippled moonship limps home after an oxygen tank explosion far from Earth.",
+    "context": "The crew used the lunar module as a lifeboat. Failure became NASA's most famous success.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ali-foreman-kinshasa",
+    "status": "promoted",
+    "genre": [
+      "sports"
+    ],
+    "kind": "headline",
+    "proposedText": "Ali Regains Title As Foreman Is Stopped",
+    "publication": "The New York Times",
+    "date": "1974-10-30",
+    "sourceUrl": "https://www.nytimes.com/1974/10/30/archives/ali-regains-title-as-foreman-is-stopped.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "In Kinshasa, the former champion knocks out the unbeaten heavyweight titleholder.",
+    "context": "Duplicate of ali-foreman seed with slight text variant — skip if id collision.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "viking-mars",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Viking 1 Lands on Mars and Sends Photos",
+    "publication": "The New York Times",
+    "date": "1976-07-21",
+    "sourceUrl": "https://www.nytimes.com/1976/07/21/archives/viking-1-lands-on-mars.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "An American lander touches down and beams back the first clear pictures from the surface.",
+    "context": "Soft-landing on Mars had failed for others. The images showed a rusty, rock-strewn plain.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "three-mile-island-news",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Radiation Released in Nuclear Accident",
+    "publication": "The New York Times",
+    "date": "1979-03-29",
+    "sourceUrl": "https://www.nytimes.com/1979/03/29/archives/radiation-released-in-nuclear-accident.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A partial meltdown at a Pennsylvania plant sends radiation into the air and fear through nearby towns.",
+    "context": "New American reactor orders stopped for decades. The film The China Syndrome had opened days earlier.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "iran-hostages",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "U.S. Embassy in Iran Seized",
+    "publication": "The New York Times",
+    "date": "1979-11-05",
+    "sourceUrl": "https://www.nytimes.com/1979/11/05/archives/us-embassy-in-iran-seized.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Students storm the compound in Tehran and take American diplomats hostage.",
+    "context": "The crisis lasted 444 days. It shadowed the Carter presidency to the end.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "mount-st-helens-erupts",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Volcano Erupts in Washington State",
+    "publication": "The New York Times",
+    "date": "1980-05-19",
+    "sourceUrl": "https://www.nytimes.com/1980/05/19/archives/volcano-erupts-in-washington-state.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Mount St. Helens blows out its north face, flattening forests and darkening the sky with ash.",
+    "context": "The mountain lost over a thousand feet of summit. Harry Truman, who refused to leave, became a folk figure.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "john-lennon-killed",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "JOHN LENNON IS SHOT TO DEATH OUTSIDE HIS HOME",
+    "publication": "The New York Times",
+    "date": "1980-12-09",
+    "sourceUrl": "https://www.nytimes.com/1980/12/09/archives/john-lennon-is-shot-to-death.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A former Beatle is killed outside his Manhattan apartment building; crowds hold a vigil.",
+    "context": "Mark David Chapman waited with an autograph book. Strawberry Fields memorial followed.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "aids-cdc",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Pneumocystis Pneumonia — Los Angeles",
+    "publication": "CDC MMWR",
+    "date": "1981-06-05",
+    "sourceUrl": "https://www.cdc.gov/mmwr/preview/mmwrhtml/june_5.htm",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A one-page bulletin notes a rare pneumonia in five previously healthy men.",
+    "context": "It is now regarded as the first published report of the AIDS epidemic in the United States.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "challenger-explodes",
+    "status": "promoted",
+    "genre": [
+      "science",
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "THE SHUTTLE EXPLODES",
+    "publication": "The New York Times",
+    "date": "1986-01-29",
+    "sourceUrl": "https://www.nytimes.com/1986/01/29/archives/the-shuttle-explodes.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A space shuttle breaks apart shortly after liftoff; a schoolteacher is among the crew.",
+    "context": "Classrooms nationwide were watching live. The Rogers Commission blamed O-ring failure in cold weather.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "chernobyl-admitted",
+    "status": "promoted",
+    "genre": [
+      "science",
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Soviet Announces Nuclear Accident",
+    "publication": "The New York Times",
+    "date": "1986-04-29",
+    "sourceUrl": "https://www.nytimes.com/1986/04/29/archives/soviet-announces-nuclear-accident.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Moscow admits a reactor accident after Swedish monitors detect a radioactive cloud.",
+    "context": "Silence lasted two days. The word Chernobyl entered every language.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "berlin-wall-opens",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "East Germany Opens Wall",
+    "publication": "The New York Times",
+    "date": "1989-11-10",
+    "sourceUrl": "https://www.nytimes.com/1989/11/10/world/east-germany-opens-wall.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Border guards step aside after a bungled announcement; crowds dance on the concrete.",
+    "context": "A spokesman misread a draft policy on live television. The Cold War's emblem fell in a night.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "mandela-freed",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "MANDELA FREED",
+    "publication": "The New York Times",
+    "date": "1990-02-12",
+    "sourceUrl": "https://www.nytimes.com/1990/02/12/world/mandela-freed.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A man walks out of prison after decades behind bars to cheers along the road.",
+    "context": "He became president four years later. Apartheid's legal architecture was already cracking.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "ussr-ends",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Gorbachev Resigns as the Soviet Union Ends",
+    "publication": "The New York Times",
+    "date": "1991-12-26",
+    "sourceUrl": "https://www.nytimes.com/1991/12/26/world/gorbachev-resigns.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The red flag comes down over the Kremlin; fifteen independent states take its place.",
+    "context": "The resignation speech was brief. Christmas Day in the West was Boxing Day history in Moscow.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "wright-brothers-flight",
+    "status": "promoted",
+    "genre": [
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "FLYING MACHINE SOARS",
+    "publication": "Virginian-Pilot",
+    "date": "1903-12-18",
+    "sourceUrl": "https://www.pilotonline.com/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Two brothers from Ohio keep a powered flyer aloft over the dunes at Kitty Hawk.",
+    "context": "Most papers buried or mocked the claim. The Pilot was among the first to treat it as news.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "titanic-london",
+    "status": "promoted",
+    "genre": [
+      "culture"
+    ],
+    "kind": "headline",
+    "proposedText": "TITANIC SUNK",
+    "publication": "Daily Mail",
+    "date": "1912-04-16",
+    "sourceUrl": "https://www.dailymail.co.uk/news/article-2129992/Titanic-anniversary-How-Daily-Mail-reported-disaster.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Early reports from mid-Atlantic say the liner is gone and survivors are aboard rescue ships.",
+    "context": "Competing papers still claimed she was being towed. The death toll climbed through the day.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "suffrage-wins",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "SUFFRAGE WINS",
+    "publication": "The New York Times",
+    "date": "1920-08-19",
+    "sourceUrl": "https://www.nytimes.com/1920/08/19/archives/suffrage-wins.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Tennessee's ratification seals a constitutional amendment giving women the vote.",
+    "context": "A young legislator switched sides after a letter from his mother. The fight had lasted decades.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "talkies-arrive",
+    "status": "promoted",
+    "genre": [
+      "culture",
+      "technology"
+    ],
+    "kind": "headline",
+    "proposedText": "Vitaphone Pictures Create Sensation",
+    "publication": "Variety",
+    "date": "1927-10-12",
+    "sourceUrl": "https://variety.com/1927/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Synchronized sound arrives in Hollywood and silent-era careers start to wobble.",
+    "context": "The Jazz Singer had premiered days earlier. Studios raced to retool stages for sound.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "empire-state-opens",
+    "status": "promoted",
+    "genre": [
+      "business"
+    ],
+    "kind": "headline",
+    "proposedText": "EMPIRE STATE TOWER OPENED",
+    "publication": "The New York Times",
+    "date": "1931-05-02",
+    "sourceUrl": "https://www.nytimes.com/1931/05/02/archives/empire-state-tower-opened.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "The world's tallest building opens on Fifth Avenue as the Depression keeps offices empty.",
+    "context": "It was nicknamed the Empty State Building. Conglomerates later filled the floors.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "polio-vaccine-works",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "SALK POLIO VACCINE PROVES SUCCESS",
+    "publication": "The New York Times",
+    "date": "1955-04-13",
+    "sourceUrl": "https://www.nytimes.com/1955/04/13/archives/salk-polio-vaccine-proves-success.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A nationwide trial shows a killed-virus vaccine can prevent the summer terror of parents.",
+    "context": "Church bells rang in some towns. Jonas Salk refused to patent the shot.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "rosa-parks-arrest",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "Negroes' Boycott Cripples Bus Line",
+    "publication": "The New York Times",
+    "date": "1956-01-08",
+    "sourceUrl": "https://www.nytimes.com/1956/01/08/archives/negroes-boycott-cripples-bus-line.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Riders in Montgomery stay off the buses after a seamstress is arrested for refusing to give up her seat.",
+    "context": "The boycott lasted 381 days. The Supreme Court ended segregated seating on the city's buses.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "first-heart-transplant",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "Heart Transplant Keeps Man Alive in South Africa",
+    "publication": "The New York Times",
+    "date": "1967-12-04",
+    "sourceUrl": "https://www.nytimes.com/1967/12/04/archives/heart-transplant-keeps-man-alive.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A Cape Town surgeon replaces a patient's failing heart with a donor organ.",
+    "context": "Christiaan Barnard's patient lived eighteen days. The operation remade transplant medicine.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "tet-offensive",
+    "status": "promoted",
+    "genre": [
+      "politics"
+    ],
+    "kind": "headline",
+    "proposedText": "VIETCONG ATTACK CITIES COVERING LENGTH OF SOUTH VIETNAM",
+    "publication": "The New York Times",
+    "date": "1968-01-31",
+    "sourceUrl": "https://www.nytimes.com/1968/01/31/archives/vietcong-attack-cities.html",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "Coordinated assaults strike urban centers during a holiday truce, shocking American viewers.",
+    "context": "Militarily costly for the attackers, it shattered official optimism about the war.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "man-on-moon-washington-post",
+    "status": "promoted",
+    "genre": [
+      "science"
+    ],
+    "kind": "headline",
+    "proposedText": "The Eagle Has Landed",
+    "publication": "The Washington Post",
+    "date": "1969-07-21",
+    "sourceUrl": "https://www.washingtonpost.com/",
+    "license": "single headline with attribution; verify license before launch",
+    "needsTranscription": false,
+    "leakedYears": [],
+    "imageUrl": null,
+    "snippet": "A lunar module sets down on the Sea of Tranquility; two astronauts prepare to walk.",
+    "context": "Armstrong's first words from the surface followed hours later. Collins remained in orbit.",
+    "difficulty": "easy"
+  }
+]

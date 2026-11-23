@@ -1,0 +1,569 @@
+[
+  {
+    "id": "armistice-signed",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "ARMISTICE SIGNED, END OF THE WAR!",
+    "publication": "The New York Times",
+    "date": "1918-11-11",
+    "sourceUrl": "https://www.nytimes.com/1918/11/11/archives/armistice-signed-end-of-the-war-hostilities-cease-at-6-am.html",
+    "difficulty": "easy",
+    "snippet": "Fighting on the Western Front stops after Germany accepts terms in a railway carriage.",
+    "context": "Crowds filled city streets before the ink was dry. The formal peace treaties took months more."
+  },
+  {
+    "id": "lindbergh-paris",
+    "kind": "headline",
+    "genre": [
+      "technology",
+      "culture"
+    ],
+    "text": "LINDBERGH DOES IT!",
+    "publication": "The New York Times",
+    "date": "1927-05-22",
+    "sourceUrl": "https://www.nytimes.com/1927/05/22/archives/lindbergh-does-it-flies-to-paris.html",
+    "difficulty": "medium",
+    "snippet": "A lone pilot reaches Paris after a nonstop hop from New York in a single-engine plane.",
+    "context": "Crowds poured onto the field at Le Bourget. He became an overnight global celebrity."
+  },
+  {
+    "id": "wall-street-collapses",
+    "kind": "headline",
+    "genre": [
+      "business"
+    ],
+    "text": "Wall St. In Panic As Stocks Crash",
+    "publication": "Brooklyn Daily Eagle",
+    "date": "1929-10-29",
+    "sourceUrl": "https://www.loc.gov/resource/sn83031151/1929-10-29/ed-1/?sp=1",
+    "difficulty": "easy",
+    "snippet": "Tickers fall behind as share prices collapse in record trading.",
+    "context": "Black Tuesday capped a week of ruin. The Dow would not reclaim its peak for a generation."
+  },
+  {
+    "id": "fdr-elected",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "ROOSEVELT WINNER",
+    "publication": "The New York Times",
+    "date": "1932-11-09",
+    "sourceUrl": "https://www.nytimes.com/1932/11/09/archives/roosevelt-winner-in-landslide.html",
+    "difficulty": "medium",
+    "snippet": "A Democratic landslide ends twelve years of Republican White House control.",
+    "context": "The Depression election remade American politics. The New Deal followed."
+  },
+  {
+    "id": "hindenburg-burns",
+    "kind": "headline",
+    "genre": [
+      "technology"
+    ],
+    "text": "HINDENBURG BURNS IN LAKEHURST CRASH",
+    "publication": "The New York Times",
+    "date": "1937-05-07",
+    "sourceUrl": "https://www.nytimes.com/1937/05/07/archives/hindenburg-burns-in-lakehurst-crash-13-passengers-killed.html",
+    "difficulty": "medium",
+    "snippet": "A German airship catches fire while mooring in New Jersey; radio captures the disaster live.",
+    "context": "Commercial passenger airships never recovered. Newsreels made the flames iconic."
+  },
+  {
+    "id": "war-declared-britain",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "BRITAIN AT WAR",
+    "publication": "Daily Express",
+    "date": "1939-09-04",
+    "sourceUrl": "https://www.bl.uk/collection-items/daily-express-britain-at-war",
+    "difficulty": "easy",
+    "snippet": "London papers announce that Britain and Germany are at war after the invasion of Poland.",
+    "context": "Chamberlain addressed the nation by radio. The 'phony war' quiet followed for months."
+  },
+  {
+    "id": "d-day-invasion",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "ALLIES INVADE FRANCE",
+    "publication": "The New York Times",
+    "date": "1944-06-06",
+    "sourceUrl": "https://www.nytimes.com/1944/06/06/archives/allies-invade-france.html",
+    "difficulty": "easy",
+    "snippet": "Combined forces cross the Channel and storm beaches under fire in northern France.",
+    "context": "Eisenhower had prepared a failure message he never needed. Paratroopers dropped hours earlier."
+  },
+  {
+    "id": "v-e-day",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "GERMANY QUITS",
+    "publication": "The New York Times",
+    "date": "1945-05-08",
+    "sourceUrl": "https://www.nytimes.com/1945/05/08/archives/germany-quits.html",
+    "difficulty": "easy",
+    "snippet": "Nazi Germany's surrender ends the war in Europe; celebrations fill Allied cities.",
+    "context": "Fighting in the Pacific continued. Truman announced the news from the White House."
+  },
+  {
+    "id": "atomic-bomb-hiroshima",
+    "kind": "headline",
+    "genre": [
+      "science",
+      "politics"
+    ],
+    "text": "FIRST ATOMIC BOMB DROPPED ON JAPAN",
+    "publication": "The New York Times",
+    "date": "1945-08-07",
+    "sourceUrl": "https://www.nytimes.com/1945/08/07/archives/first-atomic-bomb-dropped-on-japan.html",
+    "difficulty": "easy",
+    "snippet": "A single weapon levels a Japanese city; officials describe unprecedented explosive force.",
+    "context": "Most readers had never heard the word atomic. Nagasaki followed three days later."
+  },
+  {
+    "id": "israel-born",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "ISRAEL IS BORN",
+    "publication": "The Palestine Post",
+    "date": "1948-05-16",
+    "sourceUrl": "https://www.jpost.com/",
+    "difficulty": "medium",
+    "snippet": "A new state declares independence as neighboring armies prepare to invade.",
+    "context": "The paper later became the Jerusalem Post. War began within hours."
+  },
+  {
+    "id": "sputnik-orbits",
+    "kind": "headline",
+    "genre": [
+      "science",
+      "technology"
+    ],
+    "text": "Soviet Fires Earth Satellite Into Space",
+    "publication": "The New York Times",
+    "date": "1957-10-05",
+    "sourceUrl": "https://www.nytimes.com/1957/10/05/archives/soviet-fires-earth-satellite-into-space.html",
+    "difficulty": "easy",
+    "snippet": "A metal sphere circles the planet and beeps for anyone with a shortwave set.",
+    "context": "The United States founded NASA within a year. Amateur radio operators tracked the signal."
+  },
+  {
+    "id": "castro-enters-havana",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "Castro Enters Havana",
+    "publication": "The New York Times",
+    "date": "1959-01-09",
+    "sourceUrl": "https://www.nytimes.com/1959/01/09/archives/castro-enters-havana.html",
+    "difficulty": "hard",
+    "snippet": "Rebel columns roll into the capital after the dictator flees the island.",
+    "context": "Batista had left on New Year's Day. The revolution's alignment with Moscow came later."
+  },
+  {
+    "id": "berlin-wall-goes-up",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "East Germans Erect Wall Across Berlin",
+    "publication": "The New York Times",
+    "date": "1961-08-14",
+    "sourceUrl": "https://www.nytimes.com/1961/08/14/archives/east-germans-erect-wall-across-berlin.html",
+    "difficulty": "medium",
+    "snippet": "Barbed wire and concrete seal the border overnight; families wake divided.",
+    "context": "Kennedy later spoke at the wall. It stood for twenty-eight years."
+  },
+  {
+    "id": "jfk-shot",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "KENNEDY IS KILLED BY SNIPER AS HE RIDES IN CAR IN DALLAS",
+    "publication": "The New York Times",
+    "date": "1963-11-23",
+    "sourceUrl": "https://www.nytimes.com/1963/11/23/archives/kennedy-is-killed-by-sniper-as-he-rides-in-car-in-dallas.html",
+    "difficulty": "easy",
+    "snippet": "Shots strike the president's motorcade; networks drop regular programming within minutes.",
+    "context": "Johnson took the oath aboard Air Force One. The weekend froze the country to its screens."
+  },
+  {
+    "id": "beatles-arrive",
+    "kind": "headline",
+    "genre": [
+      "culture"
+    ],
+    "text": "BEATLES INVADE, COMPLETE WITH LONG HAIR AND SCREAMING FANS",
+    "publication": "The New York Times",
+    "date": "1964-02-08",
+    "sourceUrl": "https://www.nytimes.com/1964/02/08/archives/beatles-invade-complete-with-long-hair-and-screaming-fans.html",
+    "difficulty": "medium",
+    "snippet": "A British foursome lands at Kennedy Airport and is mobbed before their television debut.",
+    "context": "Ed Sullivan's show that Sunday reached tens of millions. Beatlemania had crossed the ocean."
+  },
+  {
+    "id": "mlk-assassinated",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "MARTIN LUTHER KING IS SLAIN IN MEMPHIS",
+    "publication": "The New York Times",
+    "date": "1968-04-05",
+    "sourceUrl": "https://www.nytimes.com/1968/04/05/archives/martin-luther-king-is-slain-in-memphis.html",
+    "difficulty": "easy",
+    "snippet": "A civil rights leader is shot on a motel balcony while supporting a sanitation workers' strike.",
+    "context": "Unrest followed in more than a hundred cities. Robert Kennedy spoke that night in Indianapolis."
+  },
+  {
+    "id": "woodstock-festival",
+    "kind": "headline",
+    "genre": [
+      "culture"
+    ],
+    "text": "300,000 at Folk-Rock Fair Upstate",
+    "publication": "The New York Times",
+    "date": "1969-08-17",
+    "sourceUrl": "https://www.nytimes.com/1969/08/17/archives/300000-at-folkrock-fair-upstate.html",
+    "difficulty": "medium",
+    "snippet": "Crowds overwhelm a dairy farm for a weekend of music, mud, and closed highways.",
+    "context": "Already seeded as woodstock-times in curated file — promote if not present."
+  },
+  {
+    "id": "apollo-13-safe",
+    "kind": "headline",
+    "genre": [
+      "science",
+      "technology"
+    ],
+    "text": "ASTRONAUTS SAFE AFTER SPLASHDOWN",
+    "publication": "The New York Times",
+    "date": "1970-04-18",
+    "sourceUrl": "https://www.nytimes.com/1970/04/18/archives/astronauts-safe-after-splashdown.html",
+    "difficulty": "medium",
+    "snippet": "A crippled moonship limps home after an oxygen tank explosion far from Earth.",
+    "context": "The crew used the lunar module as a lifeboat. Failure became NASA's most famous success."
+  },
+  {
+    "id": "ali-foreman-kinshasa",
+    "kind": "headline",
+    "genre": [
+      "sports"
+    ],
+    "text": "Ali Regains Title As Foreman Is Stopped",
+    "publication": "The New York Times",
+    "date": "1974-10-30",
+    "sourceUrl": "https://www.nytimes.com/1974/10/30/archives/ali-regains-title-as-foreman-is-stopped.html",
+    "difficulty": "medium",
+    "snippet": "In Kinshasa, the former champion knocks out the unbeaten heavyweight titleholder.",
+    "context": "Duplicate of ali-foreman seed with slight text variant — skip if id collision."
+  },
+  {
+    "id": "viking-mars",
+    "kind": "headline",
+    "genre": [
+      "science"
+    ],
+    "text": "Viking 1 Lands on Mars and Sends Photos",
+    "publication": "The New York Times",
+    "date": "1976-07-21",
+    "sourceUrl": "https://www.nytimes.com/1976/07/21/archives/viking-1-lands-on-mars.html",
+    "difficulty": "hard",
+    "snippet": "An American lander touches down and beams back the first clear pictures from the surface.",
+    "context": "Soft-landing on Mars had failed for others. The images showed a rusty, rock-strewn plain."
+  },
+  {
+    "id": "three-mile-island-news",
+    "kind": "headline",
+    "genre": [
+      "science"
+    ],
+    "text": "Radiation Released in Nuclear Accident",
+    "publication": "The New York Times",
+    "date": "1979-03-29",
+    "sourceUrl": "https://www.nytimes.com/1979/03/29/archives/radiation-released-in-nuclear-accident.html",
+    "difficulty": "medium",
+    "snippet": "A partial meltdown at a Pennsylvania plant sends radiation into the air and fear through nearby towns.",
+    "context": "New American reactor orders stopped for decades. The film The China Syndrome had opened days earlier."
+  },
+  {
+    "id": "iran-hostages",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "U.S. Embassy in Iran Seized",
+    "publication": "The New York Times",
+    "date": "1979-11-05",
+    "sourceUrl": "https://www.nytimes.com/1979/11/05/archives/us-embassy-in-iran-seized.html",
+    "difficulty": "medium",
+    "snippet": "Students storm the compound in Tehran and take American diplomats hostage.",
+    "context": "The crisis lasted 444 days. It shadowed the Carter presidency to the end."
+  },
+  {
+    "id": "mount-st-helens-erupts",
+    "kind": "headline",
+    "genre": [
+      "science"
+    ],
+    "text": "Volcano Erupts in Washington State",
+    "publication": "The New York Times",
+    "date": "1980-05-19",
+    "sourceUrl": "https://www.nytimes.com/1980/05/19/archives/volcano-erupts-in-washington-state.html",
+    "difficulty": "medium",
+    "snippet": "Mount St. Helens blows out its north face, flattening forests and darkening the sky with ash.",
+    "context": "The mountain lost over a thousand feet of summit. Harry Truman, who refused to leave, became a folk figure."
+  },
+  {
+    "id": "john-lennon-killed",
+    "kind": "headline",
+    "genre": [
+      "culture"
+    ],
+    "text": "JOHN LENNON IS SHOT TO DEATH OUTSIDE HIS HOME",
+    "publication": "The New York Times",
+    "date": "1980-12-09",
+    "sourceUrl": "https://www.nytimes.com/1980/12/09/archives/john-lennon-is-shot-to-death.html",
+    "difficulty": "easy",
+    "snippet": "A former Beatle is killed outside his Manhattan apartment building; crowds hold a vigil.",
+    "context": "Mark David Chapman waited with an autograph book. Strawberry Fields memorial followed."
+  },
+  {
+    "id": "aids-cdc",
+    "kind": "headline",
+    "genre": [
+      "science"
+    ],
+    "text": "Pneumocystis Pneumonia — Los Angeles",
+    "publication": "CDC MMWR",
+    "date": "1981-06-05",
+    "sourceUrl": "https://www.cdc.gov/mmwr/preview/mmwrhtml/june_5.htm",
+    "difficulty": "hard",
+    "snippet": "A one-page bulletin notes a rare pneumonia in five previously healthy men.",
+    "context": "It is now regarded as the first published report of the AIDS epidemic in the United States."
+  },
+  {
+    "id": "challenger-explodes",
+    "kind": "headline",
+    "genre": [
+      "science",
+      "technology"
+    ],
+    "text": "THE SHUTTLE EXPLODES",
+    "publication": "The New York Times",
+    "date": "1986-01-29",
+    "sourceUrl": "https://www.nytimes.com/1986/01/29/archives/the-shuttle-explodes.html",
+    "difficulty": "easy",
+    "snippet": "A space shuttle breaks apart shortly after liftoff; a schoolteacher is among the crew.",
+    "context": "Classrooms nationwide were watching live. The Rogers Commission blamed O-ring failure in cold weather."
+  },
+  {
+    "id": "chernobyl-admitted",
+    "kind": "headline",
+    "genre": [
+      "science",
+      "politics"
+    ],
+    "text": "Soviet Announces Nuclear Accident",
+    "publication": "The New York Times",
+    "date": "1986-04-29",
+    "sourceUrl": "https://www.nytimes.com/1986/04/29/archives/soviet-announces-nuclear-accident.html",
+    "difficulty": "easy",
+    "snippet": "Moscow admits a reactor accident after Swedish monitors detect a radioactive cloud.",
+    "context": "Silence lasted two days. The word Chernobyl entered every language."
+  },
+  {
+    "id": "berlin-wall-opens",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "East Germany Opens Wall",
+    "publication": "The New York Times",
+    "date": "1989-11-10",
+    "sourceUrl": "https://www.nytimes.com/1989/11/10/world/east-germany-opens-wall.html",
+    "difficulty": "easy",
+    "snippet": "Border guards step aside after a bungled announcement; crowds dance on the concrete.",
+    "context": "A spokesman misread a draft policy on live television. The Cold War's emblem fell in a night."
+  },
+  {
+    "id": "mandela-freed",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "MANDELA FREED",
+    "publication": "The New York Times",
+    "date": "1990-02-12",
+    "sourceUrl": "https://www.nytimes.com/1990/02/12/world/mandela-freed.html",
+    "difficulty": "easy",
+    "snippet": "A man walks out of prison after decades behind bars to cheers along the road.",
+    "context": "He became president four years later. Apartheid's legal architecture was already cracking."
+  },
+  {
+    "id": "ussr-ends",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "Gorbachev Resigns as the Soviet Union Ends",
+    "publication": "The New York Times",
+    "date": "1991-12-26",
+    "sourceUrl": "https://www.nytimes.com/1991/12/26/world/gorbachev-resigns.html",
+    "difficulty": "easy",
+    "snippet": "The red flag comes down over the Kremlin; fifteen independent states take its place.",
+    "context": "The resignation speech was brief. Christmas Day in the West was Boxing Day history in Moscow."
+  },
+  {
+    "id": "wright-brothers-flight",
+    "kind": "headline",
+    "genre": [
+      "technology"
+    ],
+    "text": "FLYING MACHINE SOARS",
+    "publication": "Virginian-Pilot",
+    "date": "1903-12-18",
+    "sourceUrl": "https://www.pilotonline.com/",
+    "difficulty": "hard",
+    "snippet": "Two brothers from Ohio keep a powered flyer aloft over the dunes at Kitty Hawk.",
+    "context": "Most papers buried or mocked the claim. The Pilot was among the first to treat it as news."
+  },
+  {
+    "id": "titanic-london",
+    "kind": "headline",
+    "genre": [
+      "culture"
+    ],
+    "text": "TITANIC SUNK",
+    "publication": "Daily Mail",
+    "date": "1912-04-16",
+    "sourceUrl": "https://www.dailymail.co.uk/news/article-2129992/Titanic-anniversary-How-Daily-Mail-reported-disaster.html",
+    "difficulty": "easy",
+    "snippet": "Early reports from mid-Atlantic say the liner is gone and survivors are aboard rescue ships.",
+    "context": "Competing papers still claimed she was being towed. The death toll climbed through the day."
+  },
+  {
+    "id": "suffrage-wins",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "SUFFRAGE WINS",
+    "publication": "The New York Times",
+    "date": "1920-08-19",
+    "sourceUrl": "https://www.nytimes.com/1920/08/19/archives/suffrage-wins.html",
+    "difficulty": "medium",
+    "snippet": "Tennessee's ratification seals a constitutional amendment giving women the vote.",
+    "context": "A young legislator switched sides after a letter from his mother. The fight had lasted decades."
+  },
+  {
+    "id": "talkies-arrive",
+    "kind": "headline",
+    "genre": [
+      "culture",
+      "technology"
+    ],
+    "text": "Vitaphone Pictures Create Sensation",
+    "publication": "Variety",
+    "date": "1927-10-12",
+    "sourceUrl": "https://variety.com/1927/",
+    "difficulty": "hard",
+    "snippet": "Synchronized sound arrives in Hollywood and silent-era careers start to wobble.",
+    "context": "The Jazz Singer had premiered days earlier. Studios raced to retool stages for sound."
+  },
+  {
+    "id": "empire-state-opens",
+    "kind": "headline",
+    "genre": [
+      "business"
+    ],
+    "text": "EMPIRE STATE TOWER OPENED",
+    "publication": "The New York Times",
+    "date": "1931-05-02",
+    "sourceUrl": "https://www.nytimes.com/1931/05/02/archives/empire-state-tower-opened.html",
+    "difficulty": "hard",
+    "snippet": "The world's tallest building opens on Fifth Avenue as the Depression keeps offices empty.",
+    "context": "It was nicknamed the Empty State Building. Conglomerates later filled the floors."
+  },
+  {
+    "id": "polio-vaccine-works",
+    "kind": "headline",
+    "genre": [
+      "science"
+    ],
+    "text": "SALK POLIO VACCINE PROVES SUCCESS",
+    "publication": "The New York Times",
+    "date": "1955-04-13",
+    "sourceUrl": "https://www.nytimes.com/1955/04/13/archives/salk-polio-vaccine-proves-success.html",
+    "difficulty": "medium",
+    "snippet": "A nationwide trial shows a killed-virus vaccine can prevent the summer terror of parents.",
+    "context": "Church bells rang in some towns. Jonas Salk refused to patent the shot."
+  },
+  {
+    "id": "rosa-parks-arrest",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "Negroes' Boycott Cripples Bus Line",
+    "publication": "The New York Times",
+    "date": "1956-01-08",
+    "sourceUrl": "https://www.nytimes.com/1956/01/08/archives/negroes-boycott-cripples-bus-line.html",
+    "difficulty": "medium",
+    "snippet": "Riders in Montgomery stay off the buses after a seamstress is arrested for refusing to give up her seat.",
+    "context": "The boycott lasted 381 days. The Supreme Court ended segregated seating on the city's buses."
+  },
+  {
+    "id": "first-heart-transplant",
+    "kind": "headline",
+    "genre": [
+      "science"
+    ],
+    "text": "Heart Transplant Keeps Man Alive in South Africa",
+    "publication": "The New York Times",
+    "date": "1967-12-04",
+    "sourceUrl": "https://www.nytimes.com/1967/12/04/archives/heart-transplant-keeps-man-alive.html",
+    "difficulty": "hard",
+    "snippet": "A Cape Town surgeon replaces a patient's failing heart with a donor organ.",
+    "context": "Christiaan Barnard's patient lived eighteen days. The operation remade transplant medicine."
+  },
+  {
+    "id": "tet-offensive",
+    "kind": "headline",
+    "genre": [
+      "politics"
+    ],
+    "text": "VIETCONG ATTACK CITIES COVERING LENGTH OF SOUTH VIETNAM",
+    "publication": "The New York Times",
+    "date": "1968-01-31",
+    "sourceUrl": "https://www.nytimes.com/1968/01/31/archives/vietcong-attack-cities.html",
+    "difficulty": "medium",
+    "snippet": "Coordinated assaults strike urban centers during a holiday truce, shocking American viewers.",
+    "context": "Militarily costly for the attackers, it shattered official optimism about the war."
+  },
+  {
+    "id": "man-on-moon-washington-post",
+    "kind": "headline",
+    "genre": [
+      "science"
+    ],
+    "text": "The Eagle Has Landed",
+    "publication": "The Washington Post",
+    "date": "1969-07-21",
+    "sourceUrl": "https://www.washingtonpost.com/",
+    "difficulty": "easy",
+    "snippet": "A lunar module sets down on the Sea of Tranquility; two astronauts prepare to walk.",
+    "context": "Armstrong's first words from the surface followed hours later. Collins remained in orbit."
+  }
+]

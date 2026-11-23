@@ -1,0 +1,20 @@
+[
+  { "genre": "technology", "phrase": "wireless telegraph", "start": "1901-12-12", "end": "1901-12-20", "limit": 4 },
+  { "genre": "technology", "phrase": "aeroplane flight", "start": "1903-12-17", "end": "1903-12-25", "limit": 4 },
+  { "genre": "technology", "phrase": "radio broadcasting", "start": "1920-11-01", "end": "1920-11-15", "limit": 4 },
+  { "genre": "technology", "phrase": "television demonstration", "start": "1927-04-01", "end": "1927-04-15", "limit": 3 },
+  { "genre": "technology", "phrase": "talking pictures", "start": "1927-10-01", "end": "1927-10-15", "limit": 3 },
+  { "genre": "technology", "phrase": "electronic computer", "start": "1946-02-14", "end": "1946-02-28", "limit": 4 },
+  { "genre": "technology", "phrase": "artificial satellite", "start": "1957-10-04", "end": "1957-10-12", "limit": 4 },
+  { "genre": "science", "phrase": "penicillin", "start": "1941-01-01", "end": "1941-03-01", "limit": 3 },
+  { "genre": "science", "phrase": "polio vaccine", "start": "1955-04-12", "end": "1955-04-20", "limit": 4 },
+  { "genre": "science", "phrase": "atomic energy", "start": "1945-08-06", "end": "1945-08-10", "limit": 3 },
+  { "genre": "politics", "phrase": "woman suffrage", "start": "1920-08-18", "end": "1920-08-26", "limit": 4 },
+  { "genre": "politics", "phrase": "stock market crash", "start": "1929-10-29", "end": "1929-11-02", "limit": 4 },
+  { "genre": "politics", "phrase": "lend lease", "start": "1941-03-11", "end": "1941-03-20", "limit": 3 },
+  { "genre": "sports", "phrase": "world series", "start": "1919-10-01", "end": "1919-10-10", "limit": 3 },
+  { "genre": "sports", "phrase": "olympic games", "start": "1932-07-30", "end": "1932-08-15", "limit": 3 },
+  { "genre": "culture", "phrase": "moving picture", "start": "1915-02-01", "end": "1915-03-01", "limit": 3 },
+  { "genre": "business", "phrase": "automobile show", "start": "1910-01-01", "end": "1910-01-15", "limit": 3 },
+  { "genre": "business", "phrase": "model t", "start": "1908-10-01", "end": "1908-10-15", "limit": 3 }
+]

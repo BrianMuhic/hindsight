@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="6" fill="#f7f2e7"/>
+  <!--
+    Serif H built for 16–32px: thick stems, short bracket serifs,
+    paper/ink palette matching the site masthead.
+  -->
+  <path
+    fill="#1b1915"
+    fill-rule="evenodd"
+    d="
+      M7.5 6.75h4.75v.95H9.85v6.55h12.3V7.7h-2.4v-.95H24.5v18.5h-4.75v-.95h2.4v-6.75H9.85v6.75h2.4v.95H7.5V6.75Z
+    "
+  />
+  <!-- Timeline needle — terracotta accent from the game UI. -->
+  <rect x="14.25" y="26.35" width="3.5" height="2.15" rx="1.075" fill="#b4472c"/>
+</svg>
