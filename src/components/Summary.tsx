@@ -86,6 +86,7 @@ export function Summary({
         community.beatCount,
         community.sampleSize,
         community.beatPct,
+        community.rank,
       )
     : null;
 

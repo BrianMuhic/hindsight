@@ -22,6 +22,7 @@ export interface DayComparison {
   beatCount: number;
   sampleSize: number;
   beatPct: number | null;
+  rank: number;
 }
 
 function playKey(dateKey: string, anonId: string, roundIndex: number): string {

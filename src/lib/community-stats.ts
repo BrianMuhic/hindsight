@@ -1,6 +1,6 @@
 /**
  * Once this many people have finished the day, Summary switches from
- * "You beat 47 of 62 players" to a percentage.
+ * "You were 3 out of 8" to a percentage.
  */
 export const DAY_COMPARE_PCT_THRESHOLD = 10;
 
@@ -67,16 +67,25 @@ export function withinTwoYearsPct(
 /**
  * How many other completed scores are strictly below yours.
  * sampleSize includes you once the histogram has been updated.
+ * rank is 1 + the number of scores strictly above yours.
  */
 export function dayBeatStats(
   scoreHistogram: Histogram,
   dayScore: number,
-): { beatCount: number; sampleSize: number; beatPct: number | null } {
+): {
+  beatCount: number;
+  sampleSize: number;
+  beatPct: number | null;
+  rank: number;
+} {
   const sampleSize = histogramTotal(scoreHistogram);
 
   let beatCount = 0;
+  let betterCount = 0;
   for (const [score, count] of Object.entries(scoreHistogram)) {
-    if (Number(score) < dayScore) beatCount += count;
+    const value = Number(score);
+    if (value < dayScore) beatCount += count;
+    else if (value > dayScore) betterCount += count;
   }
 
   const others = sampleSize - 1;
@@ -84,6 +93,7 @@ export function dayBeatStats(
     beatCount,
     sampleSize,
     beatPct: others > 0 ? beatCount / others : null,
+    rank: betterCount + 1,
   };
 }
 
@@ -103,13 +113,14 @@ export function formatDayComparison(
   beatCount: number | null,
   sampleSize: number,
   beatPct: number | null = null,
+  rank: number | null = null,
 ): string | null {
   if (beatCount === null || sampleSize < 1) return null;
   if (sampleSize < 2) return "You\u2019re the first to finish today";
 
-  const others = sampleSize - 1;
   if (sampleSize >= DAY_COMPARE_PCT_THRESHOLD && beatPct !== null) {
     return `You beat ${formatPct(beatPct)} of players`;
   }
-  return `You beat ${beatCount} of ${others} players`;
+  const place = rank ?? sampleSize - beatCount;
+  return `You were ${place} out of ${sampleSize}`;
 }

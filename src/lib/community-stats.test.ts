@@ -60,6 +60,7 @@ describe("dayBeatStats", () => {
     expect(result.sampleSize).toBe(2);
     expect(result.beatCount).toBe(1);
     expect(result.beatPct).toBe(1);
+    expect(result.rank).toBe(1);
   });
 
   it("counts scores strictly below yours", () => {
@@ -72,6 +73,18 @@ describe("dayBeatStats", () => {
     expect(result.sampleSize).toBe(10);
     expect(result.beatCount).toBe(8);
     expect(result.beatPct).toBeCloseTo(8 / 9);
+    expect(result.rank).toBe(1);
+  });
+
+  it("ranks behind anyone with a higher score", () => {
+    const hist = fillGuesses([
+      [100, 2],
+      [300, 1],
+      [500, 3],
+    ]);
+    const result = dayBeatStats(hist, 300);
+    expect(result.rank).toBe(4);
+    expect(result.sampleSize).toBe(6);
   });
 });
 
@@ -82,9 +95,9 @@ describe("formatters", () => {
     );
   });
 
-  it("formats day copy as counts while the base is small", () => {
-    expect(formatDayComparison(3, 5, 3 / 4)).toBe("You beat 3 of 4 players");
-    expect(formatDayComparison(0, 1, null)).toBe(
+  it("formats day copy as rank while the base is small", () => {
+    expect(formatDayComparison(3, 5, 3 / 4, 2)).toBe("You were 2 out of 5");
+    expect(formatDayComparison(0, 1, null, 1)).toBe(
       "You\u2019re the first to finish today",
     );
   });

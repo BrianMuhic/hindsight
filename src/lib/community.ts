@@ -11,6 +11,7 @@ export interface DayCommunityStats {
   beatCount: number;
   sampleSize: number;
   beatPct: number | null;
+  rank: number;
 }
 
 export interface ScoreResponse {

@@ -58,5 +58,6 @@ describe("community-store dedup", () => {
     const second = await recordDayScore(kv, base);
     expect(second.sampleSize).toBe(5);
     expect(second.beatCount).toBe(4);
+    expect(second.rank).toBe(1);
   });
 });
