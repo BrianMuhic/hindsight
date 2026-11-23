@@ -24,6 +24,13 @@
 		// see https://opennext.js.org/cloudflare/howtos/image
 		"binding": "IMAGES"
 	},
+	"kv_namespaces": [
+		{
+			"binding": "HINDSIGHT_STATS",
+			"id": "b6b41460d82546288c99ab76e9298100",
+			"preview_id": "69c5520c0fa2453c908e633c855b853b"
+		}
+	],
 	"routes": [
 		{ "pattern": "hindsightplay.com", "custom_domain": true },
 		{ "pattern": "www.hindsightplay.com", "custom_domain": true }

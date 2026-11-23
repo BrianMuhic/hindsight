@@ -1,6 +1,8 @@
 "use client";
 
 import { type Item, formatItemDate, itemCredit } from "@/content/items";
+import { formatRoundComparison } from "@/lib/community-stats";
+import type { RoundCommunityStats } from "@/lib/community";
 import { type RoundScore, bandNamesError, confidenceTier } from "@/lib/scoring";
 import type { StoredRound } from "@/lib/storage";
 import { useCountUp } from "@/lib/use-count-up";
@@ -16,12 +18,14 @@ export function RoundReveal({
   round,
   score,
   isLastRound,
+  community,
   onContinue,
 }: {
   item: Item;
   round: StoredRound;
   score: RoundScore;
   isLastRound: boolean;
+  community: RoundCommunityStats | null;
   onContinue: () => void;
 }) {
   const animatedPoints = useCountUp(score.points);
@@ -31,6 +35,10 @@ export function RoundReveal({
   const verdict = bandNamesError(score.band)
     ? score.band.label
     : `${score.band.label} \u2014 ${score.error} years out`;
+
+  const communityLine =
+    community &&
+    formatRoundComparison(community.beatPct, community.withinTwoYearsPct);
 
   return (
     <div className="animate-rise">
@@ -71,6 +79,10 @@ export function RoundReveal({
           </>
         )}
       </p>
+
+      {communityLine && (
+        <p className="mt-3 text-center text-sm text-ink-soft">{communityLine}</p>
+      )}
 
       <div className="mt-7 border-t border-rule pt-5">
         <p className="smallcaps text-ink-faint">{formatItemDate(item)}</p>

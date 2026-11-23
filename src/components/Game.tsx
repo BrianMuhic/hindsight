@@ -2,9 +2,14 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { itemYear } from "@/content/items";
+import {
+  type DayCommunityStats,
+  type RoundCommunityStats,
+  submitRound,
+} from "@/lib/community";
 import { MAX_YEAR, MIN_YEAR, buildPuzzle, localDateKey } from "@/lib/daily";
 import { ROUNDS_PER_PUZZLE, type ConfidenceId, scoreRound } from "@/lib/scoring";
-import { computeStats } from "@/lib/stats";
+import { computeStats, dayScore } from "@/lib/stats";
 import {
   EMPTY_PROGRESS,
   type Progress,
@@ -36,6 +41,10 @@ export function Game() {
   const [roundIndex, setRoundIndex] = useState(0);
   const [guess, setGuess] = useState(DEFAULT_YEAR);
   const [played, setPlayed] = useState<StoredRound[]>([]);
+  const [roundCommunity, setRoundCommunity] = useState<RoundCommunityStats | null>(
+    null,
+  );
+  const [dayCommunity, setDayCommunity] = useState<DayCommunityStats | null>(null);
 
   useEffect(() => {
     const today = localDateKey();
@@ -105,7 +114,22 @@ export function Game() {
     setPlayed(rounds);
     setProgress(next);
     saveProgress(next);
+    setRoundCommunity(null);
     setPhase("reveal");
+
+    const total = dayScore(day);
+    void submitRound({
+      dateKey: puzzle.dateKey,
+      roundIndex: rounds.length - 1,
+      guess,
+      confidence,
+      points: score.points,
+      ...(day.complete ? { dayScore: total } : {}),
+    }).then((response) => {
+      if (!response) return;
+      setRoundCommunity(response.round);
+      if (response.day) setDayCommunity(response.day);
+    });
   };
 
   const advance = () => {
@@ -115,6 +139,7 @@ export function Game() {
     }
     setRoundIndex(played.length);
     setGuess(DEFAULT_YEAR);
+    setRoundCommunity(null);
     setPhase("guess");
   };
 
@@ -129,7 +154,14 @@ export function Game() {
   }
 
   if (phase === "summary") {
-    return <Summary day={today} stats={stats} items={puzzle.rounds} />;
+    return (
+      <Summary
+        day={today}
+        stats={stats}
+        items={puzzle.rounds}
+        initialCommunity={dayCommunity}
+      />
+    );
   }
 
   return (
@@ -165,6 +197,7 @@ export function Game() {
           round={lastPlayed}
           score={scoreRound(lastPlayed.guess, lastPlayed.actual, lastPlayed.confidence)}
           isLastRound={played.length === ROUNDS_PER_PUZZLE}
+          community={roundCommunity}
           onContinue={advance}
         />
       )}

@@ -2,6 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { type Item, formatItemDate, itemCredit } from "@/content/items";
+import {
+  type DayCommunityStats,
+  fetchDayStats,
+} from "@/lib/community";
+import { formatDayComparison } from "@/lib/community-stats";
 import { formatCountdown, msUntilRollover } from "@/lib/daily";
 import { buildShareText, copyText } from "@/lib/share";
 import { CONFIDENCE_TIERS, type TileId, confidenceTier } from "@/lib/scoring";
@@ -36,13 +41,37 @@ export function Summary({
   day,
   stats,
   items,
+  initialCommunity,
 }: {
   day: StoredDay;
   stats: Stats;
   items: readonly Item[];
+  initialCommunity?: DayCommunityStats | null;
 }) {
   const [copied, setCopied] = useState(false);
+  const [community, setCommunity] = useState<DayCommunityStats | null>(
+    initialCommunity ?? null,
+  );
   const total = dayScore(day);
+
+  useEffect(() => {
+    if (initialCommunity) setCommunity(initialCommunity);
+  }, [initialCommunity]);
+
+  useEffect(() => {
+    let cancelled = false;
+    void fetchDayStats(day.dateKey, total).then((next) => {
+      if (cancelled || !next) return;
+      // Prefer the fresher sample so a GET that raced ahead of POST cannot wipe counts.
+      setCommunity((prev) => {
+        if (!prev) return next;
+        return next.sampleSize >= prev.sampleSize ? next : prev;
+      });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [day.dateKey, total]);
 
   const handleShare = async () => {
     const text = buildShareText(day, stats.streak);
@@ -52,12 +81,24 @@ export function Summary({
     }
   };
 
+  const dayLine = community
+    ? formatDayComparison(
+        community.beatCount,
+        community.sampleSize,
+        community.beatPct,
+      )
+    : null;
+
   return (
     <div className="animate-rise">
       <p className="smallcaps text-center text-ink-faint">Puzzle #{day.number}</p>
       <p className="mt-2 text-center font-serif text-6xl leading-none tabular-nums text-ink">
         {total}
       </p>
+
+      {dayLine && (
+        <p className="mt-3 text-center text-sm text-ink-soft">{dayLine}</p>
+      )}
 
       {/* Confidence against accuracy, which is the thing worth looking at. */}
       <ul className="mx-auto mt-8 flex max-w-xs flex-col gap-2.5">
