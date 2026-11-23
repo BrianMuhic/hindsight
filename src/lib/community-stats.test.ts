@@ -83,7 +83,7 @@ describe("formatters", () => {
   });
 
   it("formats day copy as counts while the base is small", () => {
-    expect(formatDayComparison(7, 12, 7 / 11)).toBe("You beat 7 of 11 players");
+    expect(formatDayComparison(3, 5, 3 / 4)).toBe("You beat 3 of 4 players");
     expect(formatDayComparison(0, 1, null)).toBe(
       "You\u2019re the first to finish today",
     );

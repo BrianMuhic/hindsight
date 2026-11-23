@@ -15,6 +15,7 @@ import {
   MAX_YEAR,
   MIN_YEAR,
   buildPuzzle,
+  isPinnedDate,
   daysBetween,
   localDateKey,
   puzzleNumberFor,
@@ -165,6 +166,8 @@ describe("buildPuzzle", () => {
       const ids: string[] = [];
       for (let day = 0; day < DAYS_PER_CYCLE; day++) {
         const key = shiftDateKey("2026-11-22", cycle * DAYS_PER_CYCLE + day);
+        // Pinned days intentionally reuse another day's lineup; skip them here.
+        if (isPinnedDate(key)) continue;
         ids.push(...buildPuzzle(key).rounds.map((r) => r.id));
       }
       expect(new Set(ids).size, `cycle ${cycle} repeated an item`).toBe(ids.length);
@@ -181,7 +184,9 @@ describe("buildPuzzle", () => {
     let smallestGap = Infinity;
 
     for (let day = 0; day < DAYS_PER_CYCLE * 4; day++) {
-      for (const round of buildPuzzle(shiftDateKey("2026-11-22", day)).rounds) {
+      const key = shiftDateKey("2026-11-22", day);
+      if (isPinnedDate(key)) continue;
+      for (const round of buildPuzzle(key).rounds) {
         const previous = lastSeen.get(round.id);
         if (previous !== undefined) smallestGap = Math.min(smallestGap, day - previous);
         lastSeen.set(round.id, day);
@@ -206,6 +211,16 @@ describe("date helpers", () => {
   it("numbers the epoch as puzzle 1", () => {
     expect(puzzleNumberFor("2026-11-22")).toBe(1);
     expect(puzzleNumberFor("2026-11-23")).toBe(2);
+  });
+
+  it("serves the pinned day-1 lineup on 2026-11-23", () => {
+    expect(buildPuzzle("2026-11-23").rounds.map((r) => r.id)).toEqual([
+      "three-mile-island-news",
+      "apple-macintosh",
+      "thatcher-resigns",
+      "usain-bolt-beijing",
+      "snapchat-spectacles",
+    ]);
   });
 
   it("counts days across a DST boundary and a leap day", () => {

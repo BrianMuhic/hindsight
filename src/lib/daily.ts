@@ -165,8 +165,43 @@ function cycleSchedule(cycle: number): readonly Item[] {
   return schedule;
 }
 
+/**
+ * Manual day overrides. Used when the algorithmic set for a date needs to be replaced
+ * without reshuffling the whole pool (e.g. moving a mid-day set to tomorrow).
+ *
+ * 2026-11-23: the set that landed on puzzle #1 after the verified-pool schedule settled —
+ * pin it as tomorrow so that lineup gets a clean calendar day.
+ */
+const PINNED_BY_DATE: Record<string, readonly string[]> = {
+  "2026-11-23": [
+    "three-mile-island-news",
+    "apple-macintosh",
+    "thatcher-resigns",
+    "usain-bolt-beijing",
+    "snapchat-spectacles",
+  ],
+};
+
+export function isPinnedDate(dateKey: string): boolean {
+  return Object.prototype.hasOwnProperty.call(PINNED_BY_DATE, dateKey);
+}
+
+function roundsFromIds(ids: readonly string[]): Item[] {
+  const byId = new Map(ITEMS.map((item) => [item.id, item]));
+  return ids.map((id) => {
+    const item = byId.get(id);
+    if (!item) throw new Error(`Unknown pinned item id: ${id}`);
+    return item;
+  });
+}
+
 export function buildPuzzle(dateKey: string): Puzzle {
   const number = puzzleNumberFor(dateKey);
+  const pinned = PINNED_BY_DATE[dateKey];
+  if (pinned) {
+    return { dateKey, number, rounds: roundsFromIds(pinned) };
+  }
+
   const dayIndex = number - 1;
 
   // Floor division, so dates before the epoch still land inside a cycle.
